@@ -21,6 +21,10 @@ FILES=(
   etf_resolver.py
   etf_data.py
   etf_analyzer.py
+  watchlist.py
+  batch.py
+  ui.py
+  feeder.py
   test_etf.py
   README.md
   .gitignore
