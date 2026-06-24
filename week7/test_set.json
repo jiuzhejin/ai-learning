@@ -1,0 +1,731 @@
+{
+  "metadata": {
+    "source": "franklin_auto_body.txt",
+    "description": "RAG evaluation test set based on The Autobiography of Benjamin Franklin",
+    "total_questions": 55,
+    "types": {
+      "factual": 22,
+      "multi_hop": 13,
+      "reasoning": 10,
+      "unanswerable": 10
+    },
+    "scoring": {
+      "faithfulness": "binary (0/1): answer supported by retrieved context or not",
+      "relevance": "binary (0/1): answer addresses the question or not",
+      "completeness": "ternary (0/0.5/1): wrong / partial / complete"
+    }
+  },
+  "questions": [
+    {
+      "id": "F01",
+      "question": "Where was Benjamin Franklin born?",
+      "answer": "Boston, New England",
+      "source_lines": [
+        165
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F02",
+      "question": "What was Franklin's father's occupation?",
+      "answer": "Tallow chandler and soap boiler",
+      "source_lines": [
+        214,
+        215
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F03",
+      "question": "How many children did Josiah Franklin have in total?",
+      "answer": "Seventeen",
+      "source_lines": [
+        162
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F04",
+      "question": "Who was Franklin's mother?",
+      "answer": "Abiah Folger, daughter of Peter Folger",
+      "source_lines": [
+        166
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F05",
+      "question": "At what age did Franklin sign indentures to serve as his brother's apprentice?",
+      "answer": "Twelve years old, to serve until age twenty-one",
+      "source_lines": [
+        360,
+        361
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F06",
+      "question": "What was the name of Franklin's first published ballad?",
+      "answer": "The Lighthouse Tragedy, about the drowning of Captain Worthilake and his two daughters",
+      "source_lines": [
+        376,
+        377,
+        378
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F07",
+      "question": "How much money did Franklin have when he arrived in Philadelphia?",
+      "answer": "A Dutch dollar and about a shilling in copper",
+      "source_lines": [
+        772,
+        773
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F08",
+      "question": "What did Franklin buy when he first arrived in Philadelphia?",
+      "answer": "Three great puffy rolls for three-penny worth of bread",
+      "source_lines": [
+        786,
+        787
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F09",
+      "question": "Who saw Franklin eating his roll as he walked up Market Street on his first day in Philadelphia?",
+      "answer": "Miss Read (Deborah Read), his future wife, who was standing at her father's door",
+      "source_lines": [
+        790,
+        791,
+        792
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F10",
+      "question": "When did Franklin arrive in London, and why were Governor Keith's promised letters not in the mail bag?",
+      "answer": "He arrived December 24, 1724. Keith had never written any letters for him; the letters were actually from Riddlesden.",
+      "source_lines": [
+        1327,
+        1328,
+        1330,
+        1337,
+        1338
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F11",
+      "question": "What famous feat of swimming did Franklin perform in London?",
+      "answer": "He swam from near Chelsea to Blackfriars, performing feats of activity both upon and under water",
+      "source_lines": [
+        1599,
+        1600,
+        1601
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F12",
+      "question": "When did Franklin marry Deborah Read?",
+      "answer": "September 1, 1730",
+      "source_lines": [
+        2320
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F13",
+      "question": "How many subscribers did Franklin's subscription library start with, and how much did each pay?",
+      "answer": "Fifty subscribers, paying forty shillings each down and ten shillings per annum",
+      "source_lines": [
+        2611,
+        2612,
+        2613
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F14",
+      "question": "How many virtues did Franklin include in his moral perfection project?",
+      "answer": "Thirteen",
+      "source_lines": [
+        2764
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F15",
+      "question": "What was the precept for Franklin's virtue of Humility?",
+      "answer": "Imitate Jesus and Socrates",
+      "source_lines": [
+        2805
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F16",
+      "question": "Under what pseudonym did Franklin publish his almanac, and when did he first publish it?",
+      "answer": "Richard Saunders, first published in 1732",
+      "source_lines": [
+        3230,
+        3231
+      ],
+      "type": "factual",
+      "difficulty": "easy"
+    },
+    {
+      "id": "F17",
+      "question": "How many copies of Poor Richard's Almanac were sold annually?",
+      "answer": "Nearly ten thousand",
+      "source_lines": [
+        3234
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F18",
+      "question": "How did Franklin's son die in 1736?",
+      "answer": "He lost a four-year-old son to smallpox taken in the common way (not by inoculation)",
+      "source_lines": [
+        3410,
+        3411
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F19",
+      "question": "When did Franklin invent his open stove, and to whom did he give the model?",
+      "answer": "In 1742. He gave the model to Robert Grace, who had an iron furnace and cast the plates.",
+      "source_lines": [
+        3980,
+        3981,
+        3983,
+        3984
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F20",
+      "question": "How many wagons did Franklin procure for General Braddock's expedition?",
+      "answer": "150 wagons and 259 horses",
+      "source_lines": [
+        4790
+      ],
+      "type": "factual",
+      "difficulty": "medium"
+    },
+    {
+      "id": "F21",
+      "question": "What were the casualties in Braddock's defeat?",
+      "answer": "63 of 86 officers killed or wounded, and 714 men killed out of 1,100",
+      "source_lines": [
+        4896,
+        4897,
+        4898
+      ],
+      "type": "factual",
+      "difficulty": "hard"
+    },
+    {
+      "id": "F22",
+      "question": "What honor did the Royal Society bestow on Franklin, and in what year?",
+      "answer": "They elected him a member (excusing the 25-guinea fee) and awarded him the Copley gold medal for the year 1753, presented by Lord Macclesfield",
+      "source_lines": [
+        5408,
+        5409,
+        5410,
+        5411,
+        5412,
+        5413,
+        5414
+      ],
+      "type": "factual",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M01",
+      "question": "How did Franklin's vegetarian diet lead to more time for reading and studying?",
+      "answer": "He proposed to his brother that he would board himself for half the money. He saved half of that, giving him more money for books. He also ate alone quickly while others went out for meals, using the remaining time for study.",
+      "source_lines": [
+        457,
+        458,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "type": "multi_hop",
+      "difficulty": "medium"
+    },
+    {
+      "id": "M02",
+      "question": "How did Governor Keith's broken promises ultimately lead Franklin to work at Palmer's printing house in London?",
+      "answer": "Keith promised letters of credit and introduction for Franklin to set up a printing business. Franklin sailed to London expecting these letters, but discovered they didn't exist. His friend Denham explained Keith's character. With no money or connections, Franklin found employment at Palmer's printing house in Bartholomew Close.",
+      "source_lines": [
+        1323,
+        1324,
+        1327,
+        1328,
+        1330,
+        1337,
+        1338,
+        1386,
+        1387
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M03",
+      "question": "How did the Junto club lead to the founding of the subscription library?",
+      "answer": "Junto members brought their books to the club room for reference during discussions. Seeing the advantage of this small collection, Franklin proposed a public subscription library to make the benefit of books more common.",
+      "source_lines": [
+        2603,
+        2604,
+        2605
+      ],
+      "type": "multi_hop",
+      "difficulty": "medium"
+    },
+    {
+      "id": "M04",
+      "question": "How did Franklin's pamphlet on paper currency help his printing business?",
+      "answer": "Franklin wrote and published 'The Nature and Necessity of a Paper Currency.' His friends in the Assembly, who supported the measure, rewarded him by employing him to print the money — a very profitable job.",
+      "source_lines": [
+        2187,
+        2188,
+        2195
+      ],
+      "type": "multi_hop",
+      "difficulty": "medium"
+    },
+    {
+      "id": "M05",
+      "question": "How did Franklin's experience soliciting subscriptions for the library change his approach to public projects?",
+      "answer": "He encountered objections and reluctance, which taught him that presenting oneself as the proposer of a useful project raises jealousy. He learned to put himself out of sight and present projects as schemes of 'a number of friends,' which made things go more smoothly.",
+      "source_lines": [
+        2632,
+        2633,
+        2634,
+        2635,
+        2636,
+        2637,
+        2638,
+        2639,
+        2640,
+        2641
+      ],
+      "type": "multi_hop",
+      "difficulty": "medium"
+    },
+    {
+      "id": "M06",
+      "question": "How did Franklin use a matching-funds trick to get the Assembly to fund the hospital?",
+      "answer": "He drafted a conditional clause: the Assembly would pay 2,000 pounds only if contributors raised an equal amount. Members opposed to the grant voted for it thinking contributors couldn't raise the money. Then Franklin used the conditional law as motivation for donors, saying every donation would be doubled. Both sides were leveraged.",
+      "source_lines": [
+        4204,
+        4208,
+        4209,
+        4218,
+        4219,
+        4220,
+        4222,
+        4223,
+        4224,
+        4225,
+        4226,
+        4227
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M07",
+      "question": "How did Franklin's swimming ability nearly keep him in England?",
+      "answer": "He taught Wygate to swim, then swam from Chelsea to Blackfriars performing feats. This impressed gentlemen who told Sir William Wyndham, who wanted Franklin to teach his sons to swim. Franklin considered opening a swimming school in London.",
+      "source_lines": [
+        1595,
+        1596,
+        1599,
+        1600,
+        1601,
+        1608,
+        1609,
+        1610
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M08",
+      "question": "What chain of events led Franklin to flee Boston for Philadelphia?",
+      "answer": "Franklin's brother James beat him and they had ongoing disputes. When James was forbidden to print the Courant, the paper was published under Benjamin's name, requiring voiding the old indenture (with a secret new one signed). When they quarreled again, Benjamin asserted his freedom knowing James couldn't produce the secret indenture. James then prevented him from getting work at other Boston print shops, forcing him to flee to New York and then Philadelphia.",
+      "source_lines": [
+        593,
+        602,
+        603,
+        604,
+        634,
+        635,
+        636,
+        637,
+        661,
+        662
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M09",
+      "question": "How did Braddock's defeat create a financial crisis for Franklin?",
+      "answer": "Franklin had personally given bond for the wagons he procured from Pennsylvania farmers. When Braddock's army was defeated and the wagons were lost or destroyed, the wagon owners demanded payment from Franklin. He would have been ruined, but General Shirley (who succeeded Braddock) eventually arranged payment.",
+      "source_lines": [
+        4790,
+        4792,
+        4892,
+        4893
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M10",
+      "question": "How did Franklin's electrical experiments lead to recognition by the Royal Society?",
+      "answer": "Franklin met Dr. Spence in Boston in 1746 who showed him electric experiments. He received a glass tube from P. Collinson of the Royal Society. He conducted experiments and sent papers to Collinson, who had them read at the Society. The papers were translated into French. Experiments at Marly verified his theories. The Royal Society then elected him a member (waiving fees) and awarded him the Copley gold medal.",
+      "source_lines": [
+        5303,
+        5304,
+        5307,
+        5308,
+        5309,
+        5408,
+        5409,
+        5410,
+        5412,
+        5413
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M11",
+      "question": "What was the connection between George Whitefield's preaching and the founding of the Academy (later University of Pennsylvania)?",
+      "answer": "A large meeting house (100 feet long, 70 broad) was built for itinerant preachers including Whitefield. Over time the trustees couldn't maintain it. Franklin negotiated for the building to be ceded to the Academy trustees, providing the physical space for the institution.",
+      "source_lines": [
+        3581
+      ],
+      "type": "multi_hop",
+      "difficulty": "hard"
+    },
+    {
+      "id": "M12",
+      "question": "How did Franklin's reading of Tryon's book ultimately contribute to his intellectual development?",
+      "answer": "Reading Tryon led him to adopt a vegetable diet. The cheap diet saved him money (which he spent on books) and time (he ate alone quickly while others went out for meals). He used the extra time for study, making greater progress due to the 'clearness of head' from temperance in eating.",
+      "source_lines": [
+        457,
+        458,
+        464,
+        465,
+        466,
+        467,
+        468,
+        469,
+        472,
+        473,
+        474,
+        475
+      ],
+      "type": "multi_hop",
+      "difficulty": "medium"
+    },
+    {
+      "id": "M13",
+      "question": "What salary was Franklin offered to work as Mr. Denham's clerk, and what brought him back to printing?",
+      "answer": "Denham offered fifty pounds per year Pennsylvania money. But Denham died in the beginning of February 1726-7, and around the same time Franklin had pleurisy. After recovering, he returned to work at Keimer's printing house.",
+      "source_lines": [
+        1637,
+        1702,
+        1703
+      ],
+      "type": "multi_hop",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R01",
+      "question": "Why did Franklin refuse a patent for his stove invention?",
+      "answer": "He declined from the principle that since we enjoy great advantages from the inventions of others, we should be glad to serve others by any invention of ours, freely and generously.",
+      "source_lines": [
+        3994,
+        3995,
+        3996,
+        3997,
+        3998
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R02",
+      "question": "Why did Franklin present his public projects as coming from a group rather than himself?",
+      "answer": "He learned from soliciting library subscriptions that presenting oneself as the proposer raises jealousy among neighbors whose help is needed. By attributing projects to 'a number of friends,' he avoided resistance and things went more smoothly.",
+      "source_lines": [
+        2632,
+        2633,
+        2634,
+        2635,
+        2636,
+        2637,
+        2638,
+        2639,
+        2640
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R03",
+      "question": "Why did Franklin add Humility as the thirteenth virtue to his list?",
+      "answer": "A Quaker friend informed him that he was generally thought proud, that his pride showed frequently in conversation, and that he was overbearing and insolent. The friend convinced him by mentioning specific instances.",
+      "source_lines": [
+        3072,
+        3073,
+        3074,
+        3075,
+        3076,
+        3077,
+        3078
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R04",
+      "question": "Why did Franklin believe Governor Keith made him false promises?",
+      "answer": "Franklin concluded Keith was not acting out of malice but from a habit of wanting to please everybody. Having little to give, Keith gave expectations instead.",
+      "source_lines": [
+        1361,
+        1362,
+        1363
+      ],
+      "type": "reasoning",
+      "difficulty": "hard"
+    },
+    {
+      "id": "R05",
+      "question": "Why did Franklin regret not inoculating his son against smallpox?",
+      "answer": "His four-year-old son died from smallpox taken 'in the common way.' He long regretted not giving inoculation. He shared this to show other parents that the regret may be the same either way (whether the child dies from the disease or from inoculation), so the safer option should be chosen.",
+      "source_lines": [
+        3410,
+        3411,
+        3412,
+        3413,
+        3414,
+        3415,
+        3416
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R06",
+      "question": "Why did Franklin think his Albany Plan of Union failed?",
+      "answer": "The colonial assemblies rejected it because they thought it gave too much power to the king (too much prerogative). The English government rejected it because they thought it gave too much power to the people (too democratic). Franklin believed the true medium had been found, but neither side accepted it.",
+      "source_lines": [
+        4488,
+        4489,
+        4490
+      ],
+      "type": "reasoning",
+      "difficulty": "hard"
+    },
+    {
+      "id": "R07",
+      "question": "Why did Franklin conceive his moral perfection project?",
+      "answer": "He wished to live without committing any fault. But he found it harder than imagined — while guarding against one fault he was surprised by another, habit took advantage of inattention, and inclination was sometimes too strong for reason. He concluded that mere conviction of virtue's value wasn't enough, and that contrary habits must be broken through a systematic method.",
+      "source_lines": [
+        2740,
+        2741,
+        2742,
+        2745,
+        2746,
+        2747,
+        2748,
+        2749,
+        2750,
+        2751,
+        2752,
+        2753
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R08",
+      "question": "What was Franklin's principle regarding personal attacks in his newspaper?",
+      "answer": "He refused to publish personal attacks, believing he had contracted with subscribers to provide useful and entertaining content. He considered spreading defamation to be an injustice, not a proper use of his press.",
+      "source_lines": [
+        3270,
+        3271,
+        3272,
+        3275,
+        3276,
+        3277,
+        3278,
+        3279,
+        3280,
+        3281
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R09",
+      "question": "Why did Franklin think the subscription library was important for Philadelphia?",
+      "answer": "Reading became fashionable after the library was established. People who had no public amusements devoted their attention to study, and within a few years, strangers observed that Philadelphians were better instructed and more intelligent than people of the same rank in other countries.",
+      "source_lines": [
+        2616,
+        2617,
+        2618,
+        2619,
+        2620,
+        2621,
+        2622
+      ],
+      "type": "reasoning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "R10",
+      "question": "Why did Franklin name his planned society 'The Society of the Free and Easy'?",
+      "answer": "Free as being, by the practice of virtues, free from the dominion of vice; and particularly by practicing industry and frugality, free from debt, which exposes a man to confinement and a species of slavery to his creditors.",
+      "source_lines": [
+        3208,
+        3209,
+        3210,
+        3211,
+        3212
+      ],
+      "type": "reasoning",
+      "difficulty": "hard"
+    },
+    {
+      "id": "U01",
+      "question": "What happened when Franklin flew a kite in a thunderstorm?",
+      "answer": null,
+      "answer_note": "The autobiography only briefly mentions 'a similar one I made soon after with a kite' in passing. No details of the famous kite experiment are provided.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "easy"
+    },
+    {
+      "id": "U02",
+      "question": "What role did Franklin play in drafting the Declaration of Independence?",
+      "answer": null,
+      "answer_note": "The autobiography ends in 1757. The Declaration of Independence (1776) is not covered in the text.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "easy"
+    },
+    {
+      "id": "U03",
+      "question": "What was Franklin's experience as ambassador to France?",
+      "answer": null,
+      "answer_note": "Franklin served as ambassador to France from 1778-1785, but the autobiography ends in 1757 and does not cover this period.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "easy"
+    },
+    {
+      "id": "U04",
+      "question": "How did Franklin invent bifocal glasses?",
+      "answer": null,
+      "answer_note": "Bifocal glasses are not mentioned anywhere in the autobiography.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "U05",
+      "question": "What did Franklin say about 'Early to bed and early to rise makes a man healthy, wealthy, and wise'?",
+      "answer": null,
+      "answer_note": "This famous saying attributed to Poor Richard is not quoted in the autobiography text. Franklin mentions writing proverbs for the almanac but does not quote this specific one.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "U06",
+      "question": "What was Franklin's role at the Constitutional Convention?",
+      "answer": null,
+      "answer_note": "The Constitutional Convention (1787) is not covered in the autobiography, which ends with events of 1757.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "easy"
+    },
+    {
+      "id": "U07",
+      "question": "What were Franklin's views on slavery?",
+      "answer": null,
+      "answer_note": "Franklin's views on slavery are not discussed in this autobiography.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "U08",
+      "question": "How did Franklin map the Gulf Stream?",
+      "answer": null,
+      "answer_note": "The Gulf Stream mapping is not mentioned in the autobiography.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "U09",
+      "question": "What is the meaning of 'A penny saved is a penny earned' from Poor Richard's Almanac?",
+      "answer": null,
+      "answer_note": "This specific proverb is not quoted in the autobiography, though Franklin mentions filling the almanac with proverbial sentences.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "medium"
+    },
+    {
+      "id": "U10",
+      "question": "What did Franklin's 'Join, or Die' snake cartoon represent?",
+      "answer": null,
+      "answer_note": "The 'Join, or Die' cartoon is not mentioned in the autobiography, though the Albany Congress is discussed.",
+      "source_lines": [],
+      "type": "unanswerable",
+      "difficulty": "hard"
+    }
+  ]
+}

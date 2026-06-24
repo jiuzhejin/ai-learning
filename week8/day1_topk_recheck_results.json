@@ -1,0 +1,45 @@
+{
+  "config": {
+    "chunk_size": 2000,
+    "min_size": 50,
+    "tolerance": 1.2,
+    "reranker": true,
+    "rerank_wide": 10,
+    "embed_model": "text-embedding-3-small",
+    "noise_threshold": 0.03
+  },
+  "baseline_k2": {
+    "top_k": 2,
+    "Hit": 0.9555555555555556,
+    "MRR": 0.8666666666666667,
+    "Compl": 0.8666666666666667,
+    "mh_Compl": 0.7307692307692307,
+    "reused": true
+  },
+  "rows": [
+    {
+      "top_k": 2,
+      "Hit": 0.9555555555555556,
+      "MRR": 0.8666666666666667,
+      "Compl": 0.8666666666666667,
+      "mh_Compl": 0.7307692307692307,
+      "reused": true
+    },
+    {
+      "top_k": 3,
+      "Hit": 0.9555555555555556,
+      "MRR": 0.9,
+      "Compl": 0.8888888888888888,
+      "mh_Compl": 0.8076923076923077,
+      "reused": false
+    },
+    {
+      "top_k": 4,
+      "Hit": 0.9555555555555556,
+      "MRR": 0.8777777777777778,
+      "Compl": 0.8777777777777778,
+      "mh_Compl": 0.8076923076923077,
+      "reused": false
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Python virtualenv internals (this folder is also a venv root)
+.venv/
+bin/
+include/
+lib/
+lib64/
+pyvenv.cfg
+iTerm2
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Logs / local data
+log/
+*.log
+.env

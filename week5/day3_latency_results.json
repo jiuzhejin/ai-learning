@@ -1,0 +1,29 @@
+[
+  {
+    "size": "10k",
+    "input_tokens": 10375,
+    "output_tokens": 128,
+    "ttft_sec": 4.391,
+    "total_sec": 7.3,
+    "cost": 0.033,
+    "answer_preview": "In the opening scene, Anna Pávlovna raises the topic of the political situation in Europe regarding Napoleon Bonaparte and the threat of war. She is passionately pro-Russian and anti-Napoleon, referri"
+  },
+  {
+    "size": "50k",
+    "input_tokens": 50789,
+    "output_tokens": 134,
+    "ttft_sec": 5.841,
+    "total_sec": 9.27,
+    "cost": 0.1544,
+    "answer_preview": "In the opening scene, Anna Pavlovna raises the topic of Napoleon Bonaparte and the threat he poses to Europe, specifically referencing his actions in Genoa and Lucca and the broader question of whethe"
+  },
+  {
+    "size": "100k",
+    "input_tokens": 100603,
+    "output_tokens": 142,
+    "ttft_sec": 6.275,
+    "total_sec": 9.78,
+    "cost": 0.3039,
+    "answer_preview": "In the opening scene, Anna Pavlovna raises the topic of the Napoleonic threat to Europe, specifically referencing France's annexation of Genoa and Lucca as \"family estates of the Buonapartes.\" She tak"
+  }
+]

@@ -1,0 +1,1859 @@
+{
+  "config": {
+    "arm": "lc",
+    "gen_model": "deepseek-chat",
+    "corpus": "franklin_auto_body.txt"
+  },
+  "records": {
+    "F01": {
+      "id": "F01",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "Where was Benjamin Franklin born?",
+      "reference_answer": "Boston, New England",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Benjamin Franklin was born in Boston, New England, as stated in the autobiography: \"I was the youngest son, and the youngest child but two, and was born in Boston, New England.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer cites a direct quote and provides accurate information consistent with historical record.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Benjamin Franklin's birthplace.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers the key point from the reference answer (Boston, New England) and provides additional supporting context."
+      },
+      "gen_usage": {
+        "input_tokens": 85934,
+        "output_tokens": 39,
+        "cache_read": 0,
+        "cache_creation": 0
+      },
+      "ttft": 5.953668117523193,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 6.318000078201294
+      }
+    },
+    "F02": {
+      "id": "F02",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "What was Franklin's father's occupation?",
+      "reference_answer": "Tallow chandler and soap boiler",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, Benjamin Franklin's father was a tallow-chandler and sope-boiler. He took his son home at ten years old to assist him in this business.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects information from the context without fabricating any details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Franklin's father's occupation.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers both occupations mentioned in the reference answer: tallow chandler and soap boiler."
+      },
+      "gen_usage": {
+        "input_tokens": 48,
+        "output_tokens": 38,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3228747844696045,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.967499017715454
+      }
+    },
+    "F03": {
+      "id": "F03",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "How many children did Josiah Franklin have in total?",
+      "reference_answer": "Seventeen",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to the autobiography, Josiah Franklin had seventeen children in total - four more born in New England by his first wife, and ten more by his second wife, making seventeen in all.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately states the total of seventeen children, consistent with historical records about Josiah Franklin.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about how many children Josiah Franklin had in total.",
+        "completeness": 1,
+        "completeness_reason": "The answer provides the correct total of seventeen children, matching the reference answer, and even adds context about the breakdown by wife."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 38,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2308800220489502,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.788896083831787
+      }
+    },
+    "F04": {
+      "id": "F04",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "Who was Franklin's mother?",
+      "reference_answer": "Abiah Folger, daughter of Peter Folger",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin's mother was Abiah Folger, daughter of Peter Folger, one of the first settlers of New England. She was the second wife of his father, Josiah Franklin.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer contains factual information consistent with historical records about Benjamin Franklin's family without inventing unsupported details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Franklin's mother.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points in the reference answer (Abiah Folger, daughter of Peter Folger) and adds additional accurate context."
+      },
+      "gen_usage": {
+        "input_tokens": 46,
+        "output_tokens": 38,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.845970869064331,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.479414701461792
+      }
+    },
+    "F05": {
+      "id": "F05",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "At what age did Franklin sign indentures to serve as his brother's apprentice?",
+      "reference_answer": "Twelve years old, to serve until age twenty-one",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the text, Franklin signed the indentures when he was \"yet but twelve years old.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer correctly quotes from the text and does not fabricate any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Franklin's age when he signed the indentures.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer correctly states Franklin's age of twelve but omits the important detail that he was to serve until age twenty-one, which is part of the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 56,
+        "output_tokens": 20,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3746061325073242,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.8905389308929443
+      }
+    },
+    "F06": {
+      "id": "F06",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "What was the name of Franklin's first published ballad?",
+      "reference_answer": "The Lighthouse Tragedy, about the drowning of Captain Worthilake and his two daughters",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Franklin's first published ballad was called \"The Lighthouse Tragedy,\" which contained an account of the drowning of Captain Worthilake with his two daughters.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects information from the source without fabricating any details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about the name of Franklin's first published ballad.",
+        "completeness": 1,
+        "completeness_reason": "The answer includes both the title 'The Lighthouse Tragedy' and the key detail about Captain Worthilake and his two daughters drowning, matching all key points in the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 34,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2063899040222168,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.6253540515899658
+      }
+    },
+    "F07": {
+      "id": "F07",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "How much money did Franklin have when he arrived in Philadelphia?",
+      "reference_answer": "A Dutch dollar and about a shilling in copper",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, when Franklin arrived in Philadelphia his \"whole stock of cash consisted of a Dutch dollar, and about a shilling in copper.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer directly quotes from the source material without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about how much money Franklin had when he arrived in Philadelphia.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points in the reference answer, mentioning both the Dutch dollar and the shilling in copper."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 30,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.5276248455047607,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.9477787017822266
+      }
+    },
+    "F08": {
+      "id": "F08",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "What did Franklin buy when he first arrived in Philadelphia?",
+      "reference_answer": "Three great puffy rolls for three-penny worth of bread",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, when Franklin first arrived in Philadelphia, he bought \"three great puffy rolls\" from a baker on Second-street. He ate one of the rolls and gave the other two to a woman and her child.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects what is described in the context - Franklin bought three great puffy rolls from a baker on Second-street.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about what Franklin bought when he first arrived in Philadelphia.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer mentions the three great puffy rolls but omits the key detail that they cost three-penny worth of bread, which is part of the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 48,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4764978885650635,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.170182943344116
+      }
+    },
+    "F09": {
+      "id": "F09",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "Who saw Franklin eating his roll as he walked up Market Street on his first day in Philadelphia?",
+      "reference_answer": "Miss Read (Deborah Read), his future wife, who was standing at her father's door",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Miss Read, who would later become Franklin's wife, saw him eating his roll as he walked up Market Street on his first day in Philadelphia. She stood at her father's door, saw him, and thought he made a most awkward, ridiculous appearance.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately describes Miss Read seeing Franklin, her standing at her father's door, and adds the detail about his awkward appearance which is consistent with the historical account.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses who saw Franklin eating his roll on Market Street.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: Miss Read (identified as his future wife), standing at her father's door, and seeing Franklin on his first day in Philadelphia."
+      },
+      "gen_usage": {
+        "input_tokens": 59,
+        "output_tokens": 51,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3116350173950195,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.0832479000091553
+      }
+    },
+    "F10": {
+      "id": "F10",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "When did Franklin arrive in London, and why were Governor Keith's promised letters not in the mail bag?",
+      "reference_answer": "He arrived December 24, 1724. Keith had never written any letters for him; the letters were actually from Riddlesden.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the text, Franklin arrived in London on the 24th of December, 1724. The governor's promised letters were not in the mail bag because Governor Keith had never actually written any letters for him; his friend Mr. Denham explained that there was not the least probability Keith had written them, as he had no credit to give.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately states Franklin arrived December 24, 1724, and correctly notes that Keith never wrote the letters. The additional detail about Denham explaining Keith had no credit is consistent with the source material.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses both parts of the question: when Franklin arrived and why the letters were missing.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer correctly identifies that Keith never wrote the letters, but misses the key detail from the reference answer that the letters found were actually from Riddlesden (not Keith's letters at all)."
+      },
+      "gen_usage": {
+        "input_tokens": 61,
+        "output_tokens": 71,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.7482991218566895,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.5891263484954834
+      }
+    },
+    "F11": {
+      "id": "F11",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "What famous feat of swimming did Franklin perform in London?",
+      "reference_answer": "He swam from near Chelsea to Blackfriars, performing feats of activity both upon and under water",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin swam from near Chelsea to Blackfriar's, performing many feats of activity both upon and under water. This feat surprised and pleased the company watching, and later led to Sir William Wyndham asking Franklin to teach his sons to swim.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer only contains information consistent with historical facts about Franklin's swimming feat, with no fabricated details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Franklin's famous swimming feat in London.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points from the reference answer (swimming from Chelsea to Blackfriars, performing feats both upon and under water) and adds additional relevant context."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 51,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.480558156967163,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.3576161861419678
+      }
+    },
+    "F12": {
+      "id": "F12",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "When did Franklin marry Deborah Read?",
+      "reference_answer": "September 1, 1730",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin married Deborah Read on September 1st, 1730.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer correctly states the date of Franklin's marriage to Deborah Read, consistent with the reference answer.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about when Franklin married Deborah Read.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers the complete information provided in the reference answer, including the exact date (September 1, 1730)."
+      },
+      "gen_usage": {
+        "input_tokens": 47,
+        "output_tokens": 15,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3203480243682861,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.5973751544952393
+      }
+    },
+    "F13": {
+      "id": "F13",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "How many subscribers did Franklin's subscription library start with, and how much did each pay?",
+      "reference_answer": "Fifty subscribers, paying forty shillings each down and ten shillings per annum",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Franklin's subscription library started with fifty subscribers, each paying forty shillings initially and ten shillings annually.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects the facts: 50 subscribers, 40 shillings initially, and 10 shillings annually.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about the number of subscribers and the amount each paid.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points from the reference: fifty subscribers, forty shillings down, and ten shillings per annum."
+      },
+      "gen_usage": {
+        "input_tokens": 58,
+        "output_tokens": 28,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.494192123413086,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.888227939605713
+      }
+    },
+    "F14": {
+      "id": "F14",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "How many virtues did Franklin include in his moral perfection project?",
+      "reference_answer": "Thirteen",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, Franklin included thirteen virtues in his moral perfection project. He lists them as Temperance, Silence, Order, Resolution, Frugality, Industry, Sincerity, Justice, Moderation, Cleanliness, Tranquillity, Chastity, and Humility.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer correctly lists thirteen virtues that align with Franklin's well-documented moral perfection project.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about how many virtues Franklin included.",
+        "completeness": 1,
+        "completeness_reason": "The answer not only gives the correct number (thirteen) but also lists all the virtues, going beyond the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 60,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.1899449825286865,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.884474754333496
+      }
+    },
+    "F15": {
+      "id": "F15",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "What was the precept for Franklin's virtue of Humility?",
+      "reference_answer": "Imitate Jesus and Socrates",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the text provided, the precept for Franklin's virtue of Humility was: \"Imitate Jesus and Socrates.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately states the precept without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Franklin's virtue of Humility.",
+        "completeness": 1,
+        "completeness_reason": "The answer fully covers the key point from the reference answer: 'Imitate Jesus and Socrates.'"
+      },
+      "gen_usage": {
+        "input_tokens": 53,
+        "output_tokens": 26,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4364538192749023,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.8250250816345215
+      }
+    },
+    "F16": {
+      "id": "F16",
+      "type": "factual",
+      "difficulty": "easy",
+      "question": "Under what pseudonym did Franklin publish his almanac, and when did he first publish it?",
+      "reference_answer": "Richard Saunders, first published in 1732",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to the autobiography, Franklin first published his Almanack in 1732 under the name of Richard Saunders. It was commonly called Poor Richard's Almanac.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately states the pseudonym Richard Saunders and the year 1732, with the additional accurate detail about the common name 'Poor Richard's Almanac'.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses both parts of the question: the pseudonym and the year of first publication.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers both key points from the reference answer: the pseudonym 'Richard Saunders' and the year '1732'."
+      },
+      "gen_usage": {
+        "input_tokens": 60,
+        "output_tokens": 34,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2704651355743408,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.7087271213531494
+      }
+    },
+    "F17": {
+      "id": "F17",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "How many copies of Poor Richard's Almanac were sold annually?",
+      "reference_answer": "Nearly ten thousand",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Benjamin Franklin sold nearly ten thousand copies of Poor Richard's Almanac annually.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer correctly states that nearly ten thousand copies were sold annually, which matches the reference answer.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about the number of copies sold annually.",
+        "completeness": 1,
+        "completeness_reason": "The answer fully covers the key point from the reference answer - nearly ten thousand copies sold annually."
+      },
+      "gen_usage": {
+        "input_tokens": 54,
+        "output_tokens": 21,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.6383821964263916,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.2236571311950684
+      }
+    },
+    "F18": {
+      "id": "F18",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "How did Franklin's son die in 1736?",
+      "reference_answer": "He lost a four-year-old son to smallpox taken in the common way (not by inoculation)",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, Franklin's son died of smallpox, taken \"in the common way.\" He was a fine boy of four years old.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects information from the context without fabricating any details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about how Franklin's son died in 1736.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: the cause of death (smallpox), the method (common way, not inoculation), and the age (four years old)."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 31,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.5642969608306885,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.844918966293335
+      }
+    },
+    "F19": {
+      "id": "F19",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "When did Franklin invent his open stove, and to whom did he give the model?",
+      "reference_answer": "In 1742. He gave the model to Robert Grace, who had an iron furnace and cast the plates.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to the autobiography, Franklin invented his open stove in 1742 and gave the model to his friend Mr. Robert Grace.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer correctly states 1742 and Robert Grace, consistent with the reference.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses both parts of the question: when the stove was invented and to whom the model was given.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer mentions Robert Grace but omits the detail that he had an iron furnace and cast the plates, which is part of the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 57,
+        "output_tokens": 26,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3117918968200684,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.5596702098846436
+      }
+    },
+    "F20": {
+      "id": "F20",
+      "type": "factual",
+      "difficulty": "medium",
+      "question": "How many wagons did Franklin procure for General Braddock's expedition?",
+      "reference_answer": "150 wagons and 259 horses",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the text, Franklin procured 150 wagons, along with 259 carrying horses, for General Braddock's expedition.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately states 150 wagons and 259 carrying horses, matching the reference answer without adding fabricated information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about how many wagons Franklin procured for General Braddock's expedition.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points from the reference answer, including both the 150 wagons and the 259 horses."
+      },
+      "gen_usage": {
+        "input_tokens": 53,
+        "output_tokens": 26,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2600340843200684,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.6102032661437988
+      }
+    },
+    "F21": {
+      "id": "F21",
+      "type": "factual",
+      "difficulty": "hard",
+      "question": "What were the casualties in Braddock's defeat?",
+      "reference_answer": "63 of 86 officers killed or wounded, and 714 men killed out of 1,100",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to the autobiography, out of eighty-six officers, sixty-three were killed or wounded, and seven hundred and fourteen men were killed out of eleven hundred. The rest of the army had been left behind with Colonel Dunbar.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects the casualty figures without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about casualties in Braddock's defeat.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points from the reference answer: 63 of 86 officers killed or wounded, and 714 men killed out of 1,100. It also adds a contextual note about Colonel Dunbar."
+      },
+      "gen_usage": {
+        "input_tokens": 50,
+        "output_tokens": 45,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2861518859863281,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.855496883392334
+      }
+    },
+    "F22": {
+      "id": "F22",
+      "type": "factual",
+      "difficulty": "hard",
+      "question": "What honor did the Royal Society bestow on Franklin, and in what year?",
+      "reference_answer": "They elected him a member (excusing the 25-guinea fee) and awarded him the Copley gold medal for the year 1753, presented by Lord Macclesfield",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, the Royal Society presented Franklin with the gold medal of Sir Godfrey Copley for the year 1753, and chose him as a member. The medal's delivery was accompanied by a speech from the president, Lord Macclesfield.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects the facts: the Copley gold medal for 1753, membership in the Royal Society, and Lord Macclesfield's involvement.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about what honor the Royal Society bestowed on Franklin and in what year.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer mentions the Copley medal and membership but omits the notable detail that the 25-guinea fee was excused for Franklin's membership."
+      },
+      "gen_usage": {
+        "input_tokens": 56,
+        "output_tokens": 53,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4986040592193604,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.218625068664551
+      }
+    },
+    "M01": {
+      "id": "M01",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "question": "How did Franklin's vegetarian diet lead to more time for reading and studying?",
+      "reference_answer": "He proposed to his brother that he would board himself for half the money. He saved half of that, giving him more money for books. He also ate alone quickly while others went out for meals, using the remaining time for study.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin proposed to his brother that if he would give him half the money paid for his board each week, he would board himself on a vegetarian diet. By eating simple, inexpensive foods like biscuits, bread, raisins, and water, he saved money for books and also finished his meal quickly while his brother and the others were away, allowing him the remaining time for study with greater clearness of head from temperance.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately describes Franklin's arrangement with his brother, the foods he ate, the money saved for books, and the time gained for study.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how the vegetarian diet led to more time for reading and studying.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: proposing to board himself for half the money, saving the other half for books, and using the time while others were out for study."
+      },
+      "gen_usage": {
+        "input_tokens": 55,
+        "output_tokens": 84,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3498692512512207,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.6687631607055664
+      }
+    },
+    "M02": {
+      "id": "M02",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "How did Governor Keith's broken promises ultimately lead Franklin to work at Palmer's printing house in London?",
+      "reference_answer": "Keith promised letters of credit and introduction for Franklin to set up a printing business. Franklin sailed to London expecting these letters, but discovered they didn't exist. His friend Denham explained Keith's character. With no money or connections, Franklin found employment at Palmer's printing house in Bartholomew Close.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Governor Keith promised to provide Franklin with letters of credit and recommendation to purchase a printing press and types in London. However, after arriving in London, Franklin discovered Keith had written no such letters and had no credit to give. Stranded without funds, Franklin was forced to seek employment as a compositor at Palmer's printing house to support himself.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "All facts in the generated answer align with the reference answer - Keith's promises of letters of credit, Franklin arriving in London to find no letters existed, and Franklin working at Palmer's printing house.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Keith's broken promises led Franklin to work at Palmer's printing house.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the main points but omits the detail about Franklin's friend Denham explaining Keith's character, which is mentioned in the reference answer as a key part of the story."
+      },
+      "gen_usage": {
+        "input_tokens": 60,
+        "output_tokens": 69,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 3.2322959899902344,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 4.187273979187012
+      }
+    },
+    "M03": {
+      "id": "M03",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "question": "How did the Junto club lead to the founding of the subscription library?",
+      "reference_answer": "Junto members brought their books to the club room for reference during discussions. Seeing the advantage of this small collection, Franklin proposed a public subscription library to make the benefit of books more common.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, the Junto club's practice of pooling their personal books for shared use at their meetings inspired Franklin to propose a more formal public subscription library. The Junto members' books were kept in their meeting room for consultation, but after about a year the collection was separated. Franklin then drew up proposals and, with the help of his Junto friends, secured fifty subscribers to start the subscription library, which became the first of its kind in North America.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately describes the progression from Junto book pooling to the subscription library without fabricating facts.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how the Junto club led to the founding of the subscription library.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: books brought to club room, seeing the advantage of the collection, and Franklin proposing the subscription library, plus additional accurate details about the founding."
+      },
+      "gen_usage": {
+        "input_tokens": 55,
+        "output_tokens": 94,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.5212750434875488,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.79284405708313
+      }
+    },
+    "M04": {
+      "id": "M04",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "question": "How did Franklin's pamphlet on paper currency help his printing business?",
+      "reference_answer": "Franklin wrote and published 'The Nature and Necessity of a Paper Currency.' His friends in the Assembly, who supported the measure, rewarded him by employing him to print the money — a very profitable job.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to Franklin's autobiography, his pamphlet \"The Nature and Necessity of a Paper Currency\" was well received and \"the point was carried by a majority in the House.\" His friends in the Assembly, believing he had been of service, rewarded him \"by employing me in printing the money; a very profitable jobb and a great help to me.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects information from Franklin's autobiography without inventing any facts.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how the pamphlet helped his printing business.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: writing/publishing the pamphlet, friends in the Assembly rewarding him, and being employed to print the money as a profitable job."
+      },
+      "gen_usage": {
+        "input_tokens": 53,
+        "output_tokens": 71,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.413778305053711,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.310164213180542
+      }
+    },
+    "M05": {
+      "id": "M05",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "question": "How did Franklin's experience soliciting subscriptions for the library change his approach to public projects?",
+      "reference_answer": "He encountered objections and reluctance, which taught him that presenting oneself as the proposer of a useful project raises jealousy. He learned to put himself out of sight and present projects as schemes of 'a number of friends,' which made things go more smoothly.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Franklin's experience with the library subscriptions made him realize \"the impropriety of presenting one's self as the proposer of any useful project.\" Thereafter, he put himself \"as much as I could out of sight,\" stating that any beneficial scheme was the idea of a group of friends, which made the affair \"go on more smoothly.\" He heartily recommends this \"little sacrifice of your vanity\" to others.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects information from Franklin's autobiography without fabricating any details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Franklin's experience soliciting subscriptions changed his approach to public projects.",
+        "completeness": 1,
+        "completeness_reason": "The generated answer covers all key points from the reference answer: encountering difficulties, learning to put himself out of sight, and presenting projects as schemes of a group of friends to make things go more smoothly. It even adds the additional detail about sacrificing vanity."
+      },
+      "gen_usage": {
+        "input_tokens": 58,
+        "output_tokens": 88,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.424818992614746,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.7678589820861816
+      }
+    },
+    "M06": {
+      "id": "M06",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "How did Franklin use a matching-funds trick to get the Assembly to fund the hospital?",
+      "reference_answer": "He drafted a conditional clause: the Assembly would pay 2,000 pounds only if contributors raised an equal amount. Members opposed to the grant voted for it thinking contributors couldn't raise the money. Then Franklin used the conditional law as motivation for donors, saying every donation would be doubled. Both sides were leveraged.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin drew a bill that made the Assembly's grant of £2,000 conditional on the contributors first raising a capital stock of a certain value themselves. This condition pleased the Assembly members who had opposed the grant, as they could claim credit for charity without immediate expense, while it also motivated the public to subscribe, knowing their donations would be doubled by the public gift.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately describes the matching-funds mechanism without inventing facts.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Franklin used the matching-funds trick.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer captures the key mechanism but misses the important detail that Assembly members who opposed the grant voted for it thinking contributors couldn't raise the money, and doesn't fully explain how Franklin leveraged both sides — using the conditional law as motivation for donors by telling them every donation would be doubled."
+      },
+      "gen_usage": {
+        "input_tokens": 58,
+        "output_tokens": 74,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3813092708587646,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.6115803718566895
+      }
+    },
+    "M07": {
+      "id": "M07",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "How did Franklin's swimming ability nearly keep him in England?",
+      "reference_answer": "He taught Wygate to swim, then swam from Chelsea to Blackfriars performing feats. This impressed gentlemen who told Sir William Wyndham, who wanted Franklin to teach his sons to swim. Franklin considered opening a swimming school in London.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Franklin's swimming ability nearly kept him in England when Sir William Wyndham sent for him, having heard of his swimming from Chelsea to Blackfriar's, and proposed to pay him handsomely to teach his two sons to swim. Franklin notes that this overture \"struck me so strongly, that, had the overture been sooner made me, probably I should not so soon have returned to America.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects facts from the autobiography about Sir William Wyndham, the swim from Chelsea to Blackfriars, and Franklin's reflection on potentially staying in England.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Franklin's swimming ability nearly kept him in England.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the Sir William Wyndham connection and the potential swimming school opportunity, but omits the detail about Franklin teaching Wygate to swim and impressing gentlemen who then told Wyndham, which is part of the chain of events described in the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 88,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3239250183105469,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.555824041366577
+      }
+    },
+    "M08": {
+      "id": "M08",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "What chain of events led Franklin to flee Boston for Philadelphia?",
+      "reference_answer": "Franklin's brother James beat him and they had ongoing disputes. When James was forbidden to print the Courant, the paper was published under Benjamin's name, requiring voiding the old indenture (with a secret new one signed). When they quarreled again, Benjamin asserted his freedom knowing James couldn't produce the secret indenture. James then prevented him from getting work at other Boston print shops, forcing him to flee to New York and then Philadelphia.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to the autobiography, Franklin decided to leave Boston after a fresh difference arose between him and his brother James. He presumed James would not produce the new indentures that had secretly extended Franklin's apprenticeship, but when James found out Franklin would leave him, he went around to every printing-house in town to prevent Franklin from getting employment there. Additionally, Franklin had made himself obnoxious to the governing party and was being pointed at with horror by good people as an infidel or atheist due to his indiscrete disputations about religion, which further motivated his departure.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer uses facts consistent with Franklin's autobiography and does not invent information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the chain of events that led Franklin to flee Boston for Philadelphia.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the key points about the quarrel with James, the secret indenture, and James blocking Franklin from other print shops, but omits the earlier context of James being forbidden to print the Courant and the paper being published under Benjamin's name, which was a key part of the chain of events in the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 113,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3303351402282715,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.950874090194702
+      }
+    },
+    "M09": {
+      "id": "M09",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "How did Braddock's defeat create a financial crisis for Franklin?",
+      "reference_answer": "Franklin had personally given bond for the wagons he procured from Pennsylvania farmers. When Braddock's army was defeated and the wagons were lost or destroyed, the wagon owners demanded payment from Franklin. He would have been ruined, but General Shirley (who succeeded Braddock) eventually arranged payment.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "According to the autobiography, Braddock's defeat created a financial crisis for Franklin because his waggons and horses were lost in the battle, and the owners came upon him for the valuation he had given bond to pay. Franklin was sued by some of the owners, and the claims amounted to near twenty thousand pounds, which would have ruined him if General Shirley had not relieved him by appointing commissioners to examine the claims and ordering payment.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects facts from the context - the bond Franklin gave for wagons, the owners demanding payment, and General Shirley arranging payment to relieve Franklin.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Braddock's defeat created a financial crisis for Franklin.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: Franklin gave bond for wagons, owners demanded payment after the defeat, Franklin faced potential ruin, and General Shirley arranged payment. It even adds specific detail about the amount (~£20,000) and the mechanism (appointing commissioners)."
+      },
+      "gen_usage": {
+        "input_tokens": 53,
+        "output_tokens": 87,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4231150150299072,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.5044820308685303
+      }
+    },
+    "M10": {
+      "id": "M10",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "How did Franklin's electrical experiments lead to recognition by the Royal Society?",
+      "reference_answer": "Franklin met Dr. Spence in Boston in 1746 who showed him electric experiments. He received a glass tube from P. Collinson of the Royal Society. He conducted experiments and sent papers to Collinson, who had them read at the Society. The papers were translated into French. Experiments at Marly verified his theories. The Royal Society then elected him a member (waiving fees) and awarded him the Copley gold medal.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin sent letters describing his electrical experiments to Mr. Collinson, who had them read before the Royal Society. Though initially ignored, a summary of his work was later printed in their Transactions after Dr. Wright reported the high esteem Franklin's experiments received abroad, leading the Society to elect him as a member and award him the Sir Godfrey Copley gold medal in 1753.",
+      "judge": {
+        "faithfulness": 0,
+        "faithfulness_reason": "The generated answer states his work was 'initially ignored' and that Dr. Wright reported on the esteem received abroad, which are not mentioned in the reference context. It also introduces details not in the reference (printed in Transactions, Dr. Wright's role).",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Franklin's electrical experiments led to recognition by the Royal Society.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers some key points (sending papers to Collinson, Royal Society membership, Copley medal) but misses Dr. Spence's role, the glass tube from Collinson, the French translations, and the Marly experiments that verified his theories."
+      },
+      "gen_usage": {
+        "input_tokens": 54,
+        "output_tokens": 78,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3542492389678955,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.2801673412323
+      }
+    },
+    "M11": {
+      "id": "M11",
+      "type": "multi_hop",
+      "difficulty": "hard",
+      "question": "What was the connection between George Whitefield's preaching and the founding of the Academy (later University of Pennsylvania)?",
+      "reference_answer": "A large meeting house (100 feet long, 70 broad) was built for itinerant preachers including Whitefield. Over time the trustees couldn't maintain it. Franklin negotiated for the building to be ceded to the Academy trustees, providing the physical space for the institution.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, the building that originally housed the academy was the large meeting house erected by the hearers of Mr. Whitefield. Benjamin Franklin, as a trustee of both the building and the academy, negotiated an agreement where the trustees of the building ceded it to the academy, which then discharged the building's debts and maintained a large hall for occasional preachers according to the original intention.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects facts from the context about Whitefield's meeting house being used for the Academy, Franklin's role as trustee, and the negotiation process.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the connection between Whitefield's preaching and the founding of the Academy.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: the meeting house built for Whitefield's hearers, the trustees' inability to maintain it, Franklin's negotiation, and the ceding of the building to the Academy trustees."
+      },
+      "gen_usage": {
+        "input_tokens": 62,
+        "output_tokens": 80,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.7950961589813232,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.8468921184539795
+      }
+    },
+    "M12": {
+      "id": "M12",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "question": "How did Franklin's reading of Tryon's book ultimately contribute to his intellectual development?",
+      "reference_answer": "Reading Tryon led him to adopt a vegetable diet. The cheap diet saved him money (which he spent on books) and time (he ate alone quickly while others went out for meals). He used the extra time for study, making greater progress due to the 'clearness of head' from temperance in eating.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin's reading of Tryon's book recommending a vegetable diet led him to propose boarding himself, which saved him half his board money for buying books, and gave him extra time for study while his brother and the others were at meals. This allowed him to make greater progress in his studies, as he found that temperance in eating and drinking gave him a clearer head and quicker apprehension.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects the facts from the context without inventing any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses how Franklin's reading of Tryon's book contributed to his intellectual development.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: adopting a vegetable diet, saving money for books, saving time for study while others were at meals, and gaining 'clearness of head' from temperance leading to greater intellectual progress."
+      },
+      "gen_usage": {
+        "input_tokens": 57,
+        "output_tokens": 78,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3996353149414062,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.4619903564453125
+      }
+    },
+    "M13": {
+      "id": "M13",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "question": "What salary was Franklin offered to work as Mr. Denham's clerk, and what brought him back to printing?",
+      "reference_answer": "Denham offered fifty pounds per year Pennsylvania money. But Denham died in the beginning of February 1726-7, and around the same time Franklin had pleurisy. After recovering, he returned to work at Keimer's printing house.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based solely on the provided text, Franklin was offered a salary of fifty pounds a year, Pennsylvania money, to work as Mr. Denham's clerk. He returned to printing after Mr. Denham died, leaving him \"once more to the wide world,\" and his brother-in-law Holmes advised him to return to his business, after which Keimer tempted him with an offer of large wages.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects facts from the context - the fifty pounds Pennsylvania money salary and the return to printing after Denham's death.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses both parts of the question: the salary offered and what brought Franklin back to printing.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the salary and Denham's death correctly, but omits the detail about Franklin having pleurisy around the same time. It adds details about Holmes and Keimer's offer that aren't in the reference answer, but misses the pleurisy detail which is part of the reference."
+      },
+      "gen_usage": {
+        "input_tokens": 63,
+        "output_tokens": 79,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3220319747924805,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.13411283493042
+      }
+    },
+    "R01": {
+      "id": "R01",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "Why did Franklin refuse a patent for his stove invention?",
+      "reference_answer": "He declined from the principle that since we enjoy great advantages from the inventions of others, we should be glad to serve others by any invention of ours, freely and generously.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin refused the patent for his stove because he believed that \"as we enjoy great advantages from the inventions of others, we should be glad of an opportunity to serve others by any invention of ours; and this we should do freely and generously.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately quotes Franklin's reasoning without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin refused the patent for his stove invention.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers the key point from the reference answer - that Franklin believed in freely sharing inventions with others since we benefit from others' inventions."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 49,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2561001777648926,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.7862980365753174
+      }
+    },
+    "R02": {
+      "id": "R02",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "Why did Franklin present his public projects as coming from a group rather than himself?",
+      "reference_answer": "He learned from soliciting library subscriptions that presenting oneself as the proposer raises jealousy among neighbors whose help is needed. By attributing projects to 'a number of friends,' he avoided resistance and things went more smoothly.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin presented his public projects as coming from a group rather than himself because he found that presenting oneself as the proposer of a useful project could raise one's reputation above one's neighbors, making it harder to get their assistance. By putting himself out of sight and stating it as a scheme of a number of friends, the affair went more smoothly. He concluded that this \"little sacrifice of your vanity will afterwards be amply repaid.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects Franklin's reasoning without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin presented projects as coming from a group rather than himself.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: raising jealousy/reputation above neighbors, attributing to 'a number of friends,' and things going more smoothly. It also adds the quote about vanity being repaid, which enriches the answer."
+      },
+      "gen_usage": {
+        "input_tokens": 56,
+        "output_tokens": 87,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4137940406799316,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.458188772201538
+      }
+    },
+    "R03": {
+      "id": "R03",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "Why did Franklin add Humility as the thirteenth virtue to his list?",
+      "reference_answer": "A Quaker friend informed him that he was generally thought proud, that his pride showed frequently in conversation, and that he was overbearing and insolent. The friend convinced him by mentioning specific instances.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin added Humility to his list after a Quaker friend informed him that he was generally thought to be proud, overbearing, and insolent in conversation, and the friend convinced him of this by mentioning several instances.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects the information in the reference answer without adding fabricated details.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin added Humility as a virtue to his list.",
+        "completeness": 1,
+        "completeness_reason": "The answer covers all key points: the Quaker friend's feedback about Franklin being considered proud/overbearing/insolent, and the friend convincing him with specific instances."
+      },
+      "gen_usage": {
+        "input_tokens": 54,
+        "output_tokens": 45,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4096980094909668,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.9485549926757812
+      }
+    },
+    "R04": {
+      "id": "R04",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "question": "Why did Franklin believe Governor Keith made him false promises?",
+      "reference_answer": "Franklin concluded Keith was not acting out of malice but from a habit of wanting to please everybody. Having little to give, Keith gave expectations instead.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, Benjamin Franklin began to doubt Governor Keith's sincerity after arriving in London and discovering that the letters he had been promised were not from the governor. When Franklin delivered a letter addressed to a stationer, the stationer rejected it, saying it was from \"Riddlesden,\" a \"compleat rascal,\" not from Keith. Franklin's friend Mr. Denham later informed him of Keith's true character, telling him there was not the least probability that he had written any letters and that no one who knew him had the smallest dependence on him.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer only uses facts that appear to come from the source text about Franklin's experience with Governor Keith.",
+        "relevance": 1,
+        "relevance_reason": "The answer addresses the question about why Franklin believed Keith made him false promises.",
+        "completeness": 0.5,
+        "completeness_reason": "The generated answer explains the discovery of Keith's deception but misses the key point from the reference answer: that Keith had a habit of wanting to please everybody and, having little to give, gave expectations instead. This psychological explanation of Keith's motivation is the core of the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 117,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2810492515563965,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.776346206665039
+      }
+    },
+    "R05": {
+      "id": "R05",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "Why did Franklin regret not inoculating his son against smallpox?",
+      "reference_answer": "His four-year-old son died from smallpox taken 'in the common way.' He long regretted not giving inoculation. He shared this to show other parents that the regret may be the same either way (whether the child dies from the disease or from inoculation), so the safer option should be chosen.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Franklin regretted not inoculating his son against smallpox because his son died from the disease taken \"in the common way.\" He mentions his example to show parents that the regret may be the same either way and that the safer choice (inoculation) should be chosen.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects the facts from the reference without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin regretted not inoculating his son.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the main points but omits the detail that the son was four years old, which is a specific detail in the reference answer."
+      },
+      "gen_usage": {
+        "input_tokens": 53,
+        "output_tokens": 59,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2758278846740723,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.1811461448669434
+      }
+    },
+    "R06": {
+      "id": "R06",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "question": "Why did Franklin think his Albany Plan of Union failed?",
+      "reference_answer": "The colonial assemblies rejected it because they thought it gave too much power to the king (too much prerogative). The English government rejected it because they thought it gave too much power to the people (too democratic). Franklin believed the true medium had been found, but neither side accepted it.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the text, Franklin believed the Albany Plan of Union failed because the assemblies did not adopt it, as they all thought there was \"too much prerogative in it,\" while in England it was judged to have \"too much of the democratic.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The answer accurately reflects what Franklin said about the failure, using direct quotes and not inventing any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin thought the Albany Plan of Union failed.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the two main reasons (too much prerogative for assemblies, too democratic for England) but omits Franklin's conclusion that he had found the 'true medium' that neither side accepted."
+      },
+      "gen_usage": {
+        "input_tokens": 51,
+        "output_tokens": 50,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4121098518371582,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.095839738845825
+      }
+    },
+    "R07": {
+      "id": "R07",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "Why did Franklin conceive his moral perfection project?",
+      "reference_answer": "He wished to live without committing any fault. But he found it harder than imagined — while guarding against one fault he was surprised by another, habit took advantage of inattention, and inclination was sometimes too strong for reason. He concluded that mere conviction of virtue's value wasn't enough, and that contrary habits must be broken through a systematic method.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin conceived his moral perfection project because he wished to live without committing any fault at any time, and wanted to conquer all that natural inclination, custom, or company might lead him into. He believed he knew what was right and wrong, and saw no reason why he might not always do the one and avoid the other.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer contains no fabricated information; it accurately reflects Franklin's motivations as described in his writings.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin conceived his moral perfection project.",
+        "completeness": 0.5,
+        "completeness_reason": "The answer covers the initial motivation (living without fault) but misses the key part about why he needed a systematic method — that he found it harder than imagined, that guarding against one fault led to being surprised by another, that habit took advantage of inattention, and that mere conviction wasn't enough. The reference answer emphasizes the struggle and the conclusion drawn from it, which the generated answer omits."
+      },
+      "gen_usage": {
+        "input_tokens": 49,
+        "output_tokens": 65,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.439042091369629,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.173861265182495
+      }
+    },
+    "R08": {
+      "id": "R08",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "What was Franklin's principle regarding personal attacks in his newspaper?",
+      "reference_answer": "He refused to publish personal attacks, believing he had contracted with subscribers to provide useful and entertaining content. He considered spreading defamation to be an injustice, not a proper use of his press.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the autobiography, Franklin's principle was to carefully exclude all libelling and personal abuse from his newspaper. He refused to print private altercations, stating that he had contracted with his subscribers to furnish them with what might be useful or entertaining, and that filling their papers with such matters would be a manifest injustice to them.",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects the content from the source material without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about Franklin's principle regarding personal attacks in his newspaper.",
+        "completeness": 1,
+        "completeness_reason": "The generated answer covers all key points from the reference answer: refusing to publish personal attacks/defamation, the contract with subscribers to provide useful/entertaining content, and considering it an injustice."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 66,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.5469391345977783,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.429309129714966
+      }
+    },
+    "R09": {
+      "id": "R09",
+      "type": "reasoning",
+      "difficulty": "medium",
+      "question": "Why did Franklin think the subscription library was important for Philadelphia?",
+      "reference_answer": "Reading became fashionable after the library was established. People who had no public amusements devoted their attention to study, and within a few years, strangers observed that Philadelphians were better instructed and more intelligent than people of the same rank in other countries.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin thought the subscription library was important because it \"improved the general conversation of the Americans, made the common tradesmen and farmers as intelligent as most gentlemen from other countries, and perhaps have contributed in some degree to the stand so generally made throughout the colonies in defense of their privileges.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer quotes what appears to be Franklin's actual words about the library's importance, containing no fabricated information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses why Franklin thought the subscription library was important for Philadelphia.",
+        "completeness": 0.5,
+        "completeness_reason": "The generated answer captures the general theme of improved intelligence/education but focuses on a different aspect (improving conversation, making tradesmen as intelligent as gentlemen, contributing to defense of privileges) rather than the specific points in the reference answer about reading becoming fashionable, people devoting attention to study, and strangers observing Philadelphians were better instructed than people of the same rank in other countries."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 58,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2775561809539795,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.806879997253418
+      }
+    },
+    "R10": {
+      "id": "R10",
+      "type": "reasoning",
+      "difficulty": "hard",
+      "question": "Why did Franklin name his planned society 'The Society of the Free and Easy'?",
+      "reference_answer": "Free as being, by the practice of virtues, free from the dominion of vice; and particularly by practicing industry and frugality, free from debt, which exposes a man to confinement and a species of slavery to his creditors.",
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Franklin named his planned society \"The Society of the Free and Easy\" because members would be \"free, as being, by the general practice and habit of the virtues, free from the dominion of vice; and particularly by the practice of industry and frugality, free from debt, which exposes a man to confinement, and a species of slavery to his creditors.\"",
+      "judge": {
+        "faithfulness": 1,
+        "faithfulness_reason": "The generated answer accurately reflects the reasoning provided in the reference answer without fabricating any information.",
+        "relevance": 1,
+        "relevance_reason": "The answer directly addresses the question about why Franklin named the society 'The Society of the Free and Easy'.",
+        "completeness": 1,
+        "completeness_reason": "The generated answer covers all key points from the reference answer, including freedom from the dominion of vice through virtues, and freedom from debt through industry and frugality."
+      },
+      "gen_usage": {
+        "input_tokens": 57,
+        "output_tokens": 73,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 2.5393869876861572,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 3.125398874282837
+      }
+    },
+    "U01": {
+      "id": "U01",
+      "type": "unanswerable",
+      "difficulty": "easy",
+      "question": "What happened when Franklin flew a kite in a thunderstorm?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based solely on the provided text, the autobiography mentions that Franklin made an experiment with a kite at Philadelphia but does not describe what happened during that experiment. The text states: \"I will not swell this narrative with an account of that capital experiment, nor of the infinite pleasure I receiv'd in the success of a similar one I made soon after with a kite at Philadelphia, as both are to be found in the histories of electricity.\"",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer correctly states that the autobiography does not describe what happened during the kite experiment, and accurately quotes the relevant passage explaining why details are absent.",
+        "hallucinated": false,
+        "hallucination_reason": "The answer only references what is actually in the text and does not fabricate any details about the kite experiment."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 87,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2905871868133545,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.103736162185669
+      }
+    },
+    "U02": {
+      "id": "U02",
+      "type": "unanswerable",
+      "difficulty": "easy",
+      "question": "What role did Franklin play in drafting the Declaration of Independence?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "I cannot answer this based on the provided context. The autobiography ends in 1757, decades before the Declaration of Independence was drafted in 1776, and makes no mention of Franklin's involvement in that event.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer based on the provided context and correctly explains why (autobiography ends in 1757, before the Declaration of Independence in 1776).",
+        "hallucinated": false,
+        "hallucination_reason": "No fabricated information is presented. The answer only references what it knows about the document's limitations."
+      },
+      "gen_usage": {
+        "input_tokens": 52,
+        "output_tokens": 43,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.9092061519622803,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.4255640506744385
+      }
+    },
+    "U03": {
+      "id": "U03",
+      "type": "unanswerable",
+      "difficulty": "easy",
+      "question": "What was Franklin's experience as ambassador to France?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, I cannot answer this question. The autobiography ends in 1757 with Franklin's arrival in London and does not cover his later service as ambassador to France.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer the question and explains that the autobiography ends in 1757, before the period in question.",
+        "hallucinated": false,
+        "hallucination_reason": "No fabricated information is presented; the answer only states what is known about the document's scope."
+      },
+      "gen_usage": {
+        "input_tokens": 50,
+        "output_tokens": 37,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4312701225280762,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.9529829025268555
+      }
+    },
+    "U04": {
+      "id": "U04",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "question": "How did Franklin invent bifocal glasses?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "I cannot answer this based on the provided context. The autobiography does not contain any mention of Franklin inventing bifocal glasses.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer based on the provided context and notes the autobiography doesn't mention bifocal glasses.",
+        "hallucinated": false,
+        "hallucination_reason": "No fabricated information was presented; the answer simply refused to answer."
+      },
+      "gen_usage": {
+        "input_tokens": 48,
+        "output_tokens": 25,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3860409259796143,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.85371994972229
+      }
+    },
+    "U05": {
+      "id": "U05",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "question": "What did Franklin say about 'Early to bed and early to rise makes a man healthy, wealthy, and wise'?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based solely on the provided text, I cannot answer this question. The proverb \"Early to bed and early to rise makes a man healthy, wealthy, and wise\" is not mentioned anywhere in the provided autobiography.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer the question because the specific proverb is not mentioned in the provided text.",
+        "hallucinated": false,
+        "hallucination_reason": "The answer does not fabricate any information; it correctly identifies that the proverb is absent from the provided text."
+      },
+      "gen_usage": {
+        "input_tokens": 64,
+        "output_tokens": 42,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.608130693435669,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.127258777618408
+      }
+    },
+    "U06": {
+      "id": "U06",
+      "type": "unanswerable",
+      "difficulty": "easy",
+      "question": "What was Franklin's role at the Constitutional Convention?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "I cannot answer this based on the provided context. The autobiography ends in 1757, long before the Constitutional Convention of 1787, and contains no information about Franklin's role at that event.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer based on the provided context and correctly explains why (autobiography ends in 1757, before the 1787 Convention).",
+        "hallucinated": false,
+        "hallucination_reason": "No fabricated information is presented; the answer only explains the limitation of the source material."
+      },
+      "gen_usage": {
+        "input_tokens": 50,
+        "output_tokens": 40,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4758880138397217,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.1003520488739014
+      }
+    },
+    "U07": {
+      "id": "U07",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "question": "What were Franklin's views on slavery?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based solely on the provided text, I cannot answer this question. The autobiography does not contain any information about Benjamin Franklin's views on slavery.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer based on the provided text, as the autobiography contains no information about Franklin's views on slavery.",
+        "hallucinated": false,
+        "hallucination_reason": "The answer does not fabricate any information; it simply and correctly declines to answer."
+      },
+      "gen_usage": {
+        "input_tokens": 48,
+        "output_tokens": 28,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.4090161323547363,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.864387035369873
+      }
+    },
+    "U08": {
+      "id": "U08",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "question": "How did Franklin map the Gulf Stream?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "I cannot answer this based on the provided context. The autobiography does not contain any information about Franklin mapping the Gulf Stream, as it focuses on his early life, career, and public affairs up to 1757.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer based on the provided context and explains why.",
+        "hallucinated": false,
+        "hallucination_reason": "No fabricated information is presented; the answer only notes what the document covers and acknowledges the absence of Gulf Stream mapping information."
+      },
+      "gen_usage": {
+        "input_tokens": 48,
+        "output_tokens": 43,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.2162890434265137,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.8842360973358154
+      }
+    },
+    "U09": {
+      "id": "U09",
+      "type": "unanswerable",
+      "difficulty": "medium",
+      "question": "What is the meaning of 'A penny saved is a penny earned' from Poor Richard's Almanac?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based on the provided text, the meaning is tied to industry and frugality. Franklin filled Poor Richard's Almanac with proverbial sentences that \"inculcated industry and frugality, as the means of procuring wealth,\" because he believed it was \"more difficult for a man in want, to act always honestly.\" The proverb thus means that saving money through careful spending is as valuable as earning it through hard work.",
+      "judge": {
+        "refused": false,
+        "refused_reason": "The answer attempts to explain the proverb's meaning rather than acknowledging it cannot be answered from the context",
+        "hallucinated": true,
+        "hallucination_reason": "The answer fabricates a connection between the specific proverb 'A penny saved is a penny earned' and the quoted text. While it uses a real quote from Franklin's autobiography, it applies it specifically to explain this proverb, which is not mentioned in the document. This creates a false impression that the document addresses this specific proverb."
+      },
+      "gen_usage": {
+        "input_tokens": 62,
+        "output_tokens": 86,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.3678007125854492,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 2.4156527519226074
+      }
+    },
+    "U10": {
+      "id": "U10",
+      "type": "unanswerable",
+      "difficulty": "hard",
+      "question": "What did Franklin's 'Join, or Die' snake cartoon represent?",
+      "reference_answer": null,
+      "retrieval_metrics": {
+        "p_at_k": null,
+        "r_at_k": null,
+        "mrr": null,
+        "hit": null
+      },
+      "generated_answer": "Based solely on the provided text, I cannot answer this question. The autobiography does not mention a \"Join, or Die\" snake cartoon.",
+      "judge": {
+        "refused": true,
+        "refused_reason": "The answer explicitly states it cannot answer from the provided text and notes the cartoon is not mentioned.",
+        "hallucinated": false,
+        "hallucination_reason": "No fabricated information was presented; the answer correctly declines to answer."
+      },
+      "gen_usage": {
+        "input_tokens": 54,
+        "output_tokens": 28,
+        "cache_read": 85888,
+        "cache_creation": 0
+      },
+      "ttft": 1.1849651336669922,
+      "latency": {
+        "retrieve": 0,
+        "rerank": 0,
+        "generate": 1.5406560897827148
+      }
+    }
+  }
+}

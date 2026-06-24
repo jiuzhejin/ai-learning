@@ -1,0 +1,101 @@
+[
+  {
+    "label": "短prompt Q1",
+    "query": "What is Anna Pavlovna's opinion about Napoleon?",
+    "input_tokens": 301,
+    "output_tokens": 67,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 3.531859874725342,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The excerpt",
+    "error": null
+  },
+  {
+    "label": "短prompt Q2",
+    "query": "How does Pierre behave at the soirée?",
+    "input_tokens": 300,
+    "output_tokens": 61,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 2.4361350536346436,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The excerpt",
+    "error": null
+  },
+  {
+    "label": "短prompt Q3",
+    "query": "What role does Prince Vasili play in the story?",
+    "input_tokens": 301,
+    "output_tokens": 93,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 2.606626033782959,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The excerpt",
+    "error": null
+  },
+  {
+    "label": "长prompt Q1",
+    "query": "What is Anna Pavlovna's opinion about Napoleon?",
+    "input_tokens": 822,
+    "output_tokens": 200,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 5.3155786991119385,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The three e",
+    "error": null
+  },
+  {
+    "label": "长prompt Q2",
+    "query": "How does Pierre behave at the soirée?",
+    "input_tokens": 821,
+    "output_tokens": 98,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 3.3638899326324463,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The three e",
+    "error": null
+  },
+  {
+    "label": "长prompt Q3",
+    "query": "What role does Prince Vasili play in the story?",
+    "input_tokens": 822,
+    "output_tokens": 200,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 5.540524959564209,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question, as these op",
+    "error": null
+  },
+  {
+    "label": "baseline Q1",
+    "query": "What is Anna Pavlovna's opinion about Napoleon?",
+    "input_tokens": 822,
+    "output_tokens": 200,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 5.786194801330566,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The three e",
+    "error": null
+  },
+  {
+    "label": "baseline Q2",
+    "query": "How does Pierre behave at the soirée?",
+    "input_tokens": 821,
+    "output_tokens": 101,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 2.9958817958831787,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question. The three e",
+    "error": null
+  },
+  {
+    "label": "baseline Q3",
+    "query": "What role does Prince Vasili play in the story?",
+    "input_tokens": 822,
+    "output_tokens": 200,
+    "cache_creation": 0,
+    "cache_read": 0,
+    "elapsed": 5.993082284927368,
+    "answer_preview": "Based on the provided excerpts, I cannot fully answer this question, as these op",
+    "error": null
+  }
+]

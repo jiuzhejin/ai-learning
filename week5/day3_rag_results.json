@@ -1,0 +1,33 @@
+{
+  "timings": {
+    "chunk": 0.000311,
+    "embed_chunks": 19.199889,
+    "embed_query": 1.152925,
+    "search": 0.002952,
+    "llm_total": 5.576885,
+    "llm_ttft": 2.923
+  },
+  "chunks_count": 212,
+  "chunk_size": 2000,
+  "chunk_overlap": 200,
+  "top_k": 5,
+  "retrieved_indices": [
+    4,
+    18,
+    5,
+    14,
+    7
+  ],
+  "similarities": [
+    0.5051458924824279,
+    0.5006230174244184,
+    0.4869111581467329,
+    0.48687419054679115,
+    0.4767778819871572
+  ],
+  "llm_result": {
+    "input_tokens": 2692,
+    "output_tokens": 146,
+    "answer": "Based on the context, Anna Pávlovna raises the topic of the political situation in Europe regarding Napoleon (referred to as \"Buonaparte\") and the threat of revolution. She expresses strong opposition to Austria, accusing it of betraying Russia, and insists that **Russia alone must save Europe**. She places great faith in the Russian sovereign, describing him as virtuous and noble, and declares that Russia must \"crush the hydra of revolution\" embodied by Napoleon, whom she calls a \"murderer and villain.\" Her stance is passionately pro-Russia and anti-Napoleon, believing it is Russia's noble vocation to restore the balance of power in Europe."
+  }
+}

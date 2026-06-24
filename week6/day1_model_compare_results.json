@@ -1,0 +1,987 @@
+{
+  "small-1536": {
+    "embed_time_sec": 167.811,
+    "query_time_sec": 7.425,
+    "vector_dims": 1536,
+    "queries": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "hint": "Opening scene, strong negative stance",
+        "top_indices": [
+          7,
+          24,
+          12,
+          23,
+          13
+        ],
+        "top_sims": [
+          0.5001721294600749,
+          0.4990776174099291,
+          0.49403138027397364,
+          0.49319102839484785,
+          0.48491494643773225
+        ],
+        "top1_preview": "st occurred to him, though the question he was about to ask was the chief motive of his visit, “is i"
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "hint": "Political figure, scheming about inheritance",
+        "top_indices": [
+          101,
+          118,
+          21,
+          22,
+          70
+        ],
+        "top_sims": [
+          0.5435894403459844,
+          0.5178234867514695,
+          0.505518680123779,
+          0.4918844822111417,
+          0.48445377339923634
+        ],
+        "top1_preview": " see, my dear princess and cousin, Catherine Semënovna,” continued Prince Vasíli, returning to his t"
+      },
+      {
+        "question": "How does Pierre behave at the soirée that shocks the guests?",
+        "hint": "Socially awkward, defends Napoleon",
+        "top_indices": [
+          41,
+          20,
+          117,
+          13,
+          29
+        ],
+        "top_sims": [
+          0.5694008364529168,
+          0.5510360109269477,
+          0.543701045698356,
+          0.5407921870557986,
+          0.5314996904525363
+        ],
+        "top1_preview": "arer he drew to the house the more he felt the impossibility of going to sleep on such a night. It w"
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "hint": "Fear and duty, strict father",
+        "top_indices": [
+          149,
+          133,
+          136,
+          7,
+          49
+        ],
+        "top_sims": [
+          0.5163666513510181,
+          0.5055100623838784,
+          0.5018874747586203,
+          0.4989969562203475,
+          0.4884024576385182
+        ],
+        "top1_preview": "n. “She is so sweet, so good-natured, and her position now is a very hard one.”  “I do not think I h"
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "hint": "Deathbed, fight over inheritance/portfolio",
+        "top_indices": [
+          97,
+          121,
+          114,
+          116,
+          113
+        ],
+        "top_sims": [
+          0.6568249697647202,
+          0.5996218094734058,
+          0.5892171769813055,
+          0.5767014208318652,
+          0.5670052573010891
+        ],
+        "top1_preview": " his perspiring head, smiling and making a wide sweep with his arm, amid a thunder of applause and l"
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy?",
+        "hint": "Multiple examples across chapters",
+        "top_indices": [
+          112,
+          27,
+          50,
+          18,
+          51
+        ],
+        "top_sims": [
+          0.4606046906792915,
+          0.45856970165612154,
+          0.45624841180581555,
+          0.45377142856512465,
+          0.44979575506111
+        ],
+        "top1_preview": "g handkerchiefs to their eyes, and just in front of them their eldest sister, Catiche, with a viciou"
+      },
+      {
+        "question": "Which character struggles with finding meaning in life?",
+        "hint": "Pierre's existential crisis",
+        "top_indices": [
+          146,
+          131,
+          39,
+          8,
+          38
+        ],
+        "top_sims": [
+          0.32051877819495195,
+          0.2960884933710647,
+          0.2945093197337045,
+          0.2918078592719554,
+          0.2787709442585887
+        ],
+        "top1_preview": "into everyone’s situation. Tout comprendre, c’est tout pardonner. * Think what it must be for her, p"
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "hint": "Dissatisfaction with society life, glory",
+        "top_indices": [
+          33,
+          171,
+          172,
+          32,
+          138
+        ],
+        "top_sims": [
+          0.5269324028076077,
+          0.48842054170214155,
+          0.48702921935836324,
+          0.46347558142336565,
+          0.4478633144404784
+        ],
+        "top1_preview": "n sent abroad with an abbé as tutor, and had remained away till he was twenty. When he returned to M"
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "hint": "Likely NOT in 100k slice (comes much later)",
+        "top_indices": [
+          209,
+          208,
+          206,
+          210,
+          174
+        ],
+        "top_sims": [
+          0.4997805411146133,
+          0.45108331500746845,
+          0.41876706609394126,
+          0.41277054580104555,
+          0.4114898781651881
+        ],
+        "top1_preview": " joined Kutúzov at Braunau now separated from the Russian army, and Kutúzov was left with only his o"
+      },
+      {
+        "question": "Napoleon",
+        "hint": "Single word, tests how model handles short queries",
+        "top_indices": [
+          143,
+          26,
+          25,
+          24,
+          27
+        ],
+        "top_sims": [
+          0.46225141550677085,
+          0.44596964665710687,
+          0.4150557514320436,
+          0.41031378741506264,
+          0.39688123817229254
+        ],
+        "top1_preview": "tch the Frenchman, Moreau,” he said, alluding to the invitation made that year to Moreau to enter th"
+      }
+    ]
+  },
+  "large-3072": {
+    "embed_time_sec": 325.196,
+    "query_time_sec": 15.468,
+    "vector_dims": 3072,
+    "queries": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "hint": "Opening scene, strong negative stance",
+        "top_indices": [
+          5,
+          23,
+          26,
+          143,
+          25
+        ],
+        "top_sims": [
+          0.5678974374315554,
+          0.5496854605008408,
+          0.546883221281523,
+          0.536636190904066,
+          0.5325158911803677
+        ],
+        "top1_preview": "t today’s fete had been canceled. I confess all these festivities and fireworks are becoming weariso"
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "hint": "Political figure, scheming about inheritance",
+        "top_indices": [
+          21,
+          22,
+          68,
+          72,
+          65
+        ],
+        "top_sims": [
+          0.614221476576082,
+          0.5706974822061606,
+          0.566852461071944,
+          0.5640507413554242,
+          0.56226458159215
+        ],
+        "top1_preview": "ft her kindly and tear-worn face and it now expressed only anxiety and fear.  “How about my son Borí"
+      },
+      {
+        "question": "How does Pierre behave at the soirée that shocks the guests?",
+        "hint": "Socially awkward, defends Napoleon",
+        "top_indices": [
+          13,
+          41,
+          28,
+          20,
+          74
+        ],
+        "top_sims": [
+          0.5632694173061079,
+          0.5313667377433658,
+          0.5168004301650082,
+          0.5147310981041566,
+          0.4998299728791633
+        ],
+        "top1_preview": " to an intimate acquaintance.  Anna Pávlovna’s alarm was justified, for Pierre turned away from the "
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "hint": "Fear and duty, strict father",
+        "top_indices": [
+          125,
+          146,
+          141,
+          133,
+          8
+        ],
+        "top_sims": [
+          0.5790509232932313,
+          0.537192040589447,
+          0.5323360695799352,
+          0.5278234012915024,
+          0.5246202251916807
+        ],
+        "top1_preview": "y, pushing the letter away, and leaning his elbows on the table he drew toward him the exercise book"
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "hint": "Deathbed, fight over inheritance/portfolio",
+        "top_indices": [
+          97,
+          116,
+          114,
+          115,
+          98
+        ],
+        "top_sims": [
+          0.6856170257246912,
+          0.6837564760316268,
+          0.6822899901031462,
+          0.6722133695977341,
+          0.6432532284172433
+        ],
+        "top1_preview": " his perspiring head, smiling and making a wide sweep with his arm, amid a thunder of applause and l"
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy?",
+        "hint": "Multiple examples across chapters",
+        "top_indices": [
+          14,
+          10,
+          4,
+          83,
+          86
+        ],
+        "top_sims": [
+          0.5404405739739636,
+          0.5275508916667031,
+          0.5192935283210158,
+          0.5182939318181207,
+          0.517858193270489
+        ],
+        "top1_preview": "ducated abroad, and this reception at Anna Pávlovna’s was the first he had attended in Russia. He kn"
+      },
+      {
+        "question": "Which character struggles with finding meaning in life?",
+        "hint": "Pierre's existential crisis",
+        "top_indices": [
+          39,
+          130,
+          40,
+          41,
+          146
+        ],
+        "top_sims": [
+          0.34113723841677823,
+          0.3075679164542918,
+          0.29980996909641755,
+          0.2933056809891957,
+          0.29252834377844844
+        ],
+        "top1_preview": " vain, stupid, trivial in everything—that’s what women are when you see them in their true colors! W"
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "hint": "Dissatisfaction with society life, glory",
+        "top_indices": [
+          33,
+          56,
+          34,
+          136,
+          138
+        ],
+        "top_sims": [
+          0.6000052055701236,
+          0.5555785524213146,
+          0.5383017824660359,
+          0.5303471295927632,
+          0.5190687772173248
+        ],
+        "top1_preview": "n sent abroad with an abbé as tutor, and had remained away till he was twenty. When he returned to M"
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "hint": "Likely NOT in 100k slice (comes much later)",
+        "top_indices": [
+          206,
+          205,
+          209,
+          189,
+          208
+        ],
+        "top_sims": [
+          0.49321644680781085,
+          0.4739706054967858,
+          0.4724525276203448,
+          0.46654351089390905,
+          0.46564143078138126
+        ],
+        "top1_preview": "t simultaneously, and at the moment when the first report was heard a fourth was seen. Then two repo"
+      },
+      {
+        "question": "Napoleon",
+        "hint": "Single word, tests how model handles short queries",
+        "top_indices": [
+          26,
+          143,
+          24,
+          25,
+          23
+        ],
+        "top_sims": [
+          0.43198534040003983,
+          0.4135461595538743,
+          0.3660524972648469,
+          0.3654427617647993,
+          0.36128194057713325
+        ],
+        "top1_preview": "at Napoleon showed greatness of soul by not fearing to take on himself the whole responsibility of t"
+      }
+    ]
+  },
+  "large-1024": {
+    "embed_time_sec": 147.367,
+    "query_time_sec": 4.525,
+    "vector_dims": 1024,
+    "queries": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "hint": "Opening scene, strong negative stance",
+        "top_indices": [
+          5,
+          23,
+          143,
+          26,
+          25
+        ],
+        "top_sims": [
+          0.600429723365993,
+          0.5716988560744716,
+          0.5692756281200058,
+          0.5672480452873637,
+          0.5580040849992721
+        ],
+        "top1_preview": "t today’s fete had been canceled. I confess all these festivities and fireworks are becoming weariso"
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "hint": "Political figure, scheming about inheritance",
+        "top_indices": [
+          21,
+          22,
+          72,
+          101,
+          68
+        ],
+        "top_sims": [
+          0.6447054009456075,
+          0.6009079373515629,
+          0.5959230436665452,
+          0.5941919315861306,
+          0.591824975036166
+        ],
+        "top1_preview": "ft her kindly and tear-worn face and it now expressed only anxiety and fear.  “How about my son Borí"
+      },
+      {
+        "question": "How does Pierre behave at the soirée that shocks the guests?",
+        "hint": "Socially awkward, defends Napoleon",
+        "top_indices": [
+          13,
+          41,
+          28,
+          20,
+          83
+        ],
+        "top_sims": [
+          0.6021743780753985,
+          0.5718928818338774,
+          0.5714906776383568,
+          0.5570290986029449,
+          0.5568933023163973
+        ],
+        "top1_preview": " to an intimate acquaintance.  Anna Pávlovna’s alarm was justified, for Pierre turned away from the "
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "hint": "Fear and duty, strict father",
+        "top_indices": [
+          125,
+          141,
+          146,
+          8,
+          133
+        ],
+        "top_sims": [
+          0.5970008757840253,
+          0.5824114007493832,
+          0.5700266773192876,
+          0.5652770028107927,
+          0.5650553923118232
+        ],
+        "top1_preview": "y, pushing the letter away, and leaning his elbows on the table he drew toward him the exercise book"
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "hint": "Deathbed, fight over inheritance/portfolio",
+        "top_indices": [
+          114,
+          97,
+          116,
+          115,
+          98
+        ],
+        "top_sims": [
+          0.7091878961974971,
+          0.7067936255615983,
+          0.7052313686423597,
+          0.6998067958080222,
+          0.6791863690412436
+        ],
+        "top1_preview": "ce of the priest was heard respectfully congratulating the dying man on having received the sacramen"
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy?",
+        "hint": "Multiple examples across chapters",
+        "top_indices": [
+          14,
+          10,
+          4,
+          83,
+          84
+        ],
+        "top_sims": [
+          0.5794926688795758,
+          0.5753936204612705,
+          0.5616694429880266,
+          0.5528760591164921,
+          0.5443567832322972
+        ],
+        "top1_preview": "ducated abroad, and this reception at Anna Pávlovna’s was the first he had attended in Russia. He kn"
+      },
+      {
+        "question": "Which character struggles with finding meaning in life?",
+        "hint": "Pierre's existential crisis",
+        "top_indices": [
+          39,
+          40,
+          41,
+          130,
+          146
+        ],
+        "top_sims": [
+          0.37047160892051945,
+          0.3369022526202753,
+          0.3247693849248607,
+          0.3218467688845701,
+          0.31744832385538824
+        ],
+        "top1_preview": " vain, stupid, trivial in everything—that’s what women are when you see them in their true colors! W"
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "hint": "Dissatisfaction with society life, glory",
+        "top_indices": [
+          33,
+          56,
+          136,
+          34,
+          138
+        ],
+        "top_sims": [
+          0.6348868444424715,
+          0.595663713818307,
+          0.5698997600137448,
+          0.5670212889874005,
+          0.5660776233863187
+        ],
+        "top1_preview": "n sent abroad with an abbé as tutor, and had remained away till he was twenty. When he returned to M"
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "hint": "Likely NOT in 100k slice (comes much later)",
+        "top_indices": [
+          206,
+          205,
+          209,
+          208,
+          189
+        ],
+        "top_sims": [
+          0.5216616232897551,
+          0.5129310623048339,
+          0.4924211729445375,
+          0.49206852818024144,
+          0.4917839585129941
+        ],
+        "top1_preview": "t simultaneously, and at the moment when the first report was heard a fourth was seen. Then two repo"
+      },
+      {
+        "question": "Napoleon",
+        "hint": "Single word, tests how model handles short queries",
+        "top_indices": [
+          26,
+          143,
+          23,
+          24,
+          25
+        ],
+        "top_sims": [
+          0.4355174414056943,
+          0.4281511329396199,
+          0.3811467757068713,
+          0.37755035737487064,
+          0.36380874257811024
+        ],
+        "top1_preview": "at Napoleon showed greatness of soul by not fearing to take on himself the whole responsibility of t"
+      }
+    ]
+  },
+  "large-512": {
+    "embed_time_sec": 56.984,
+    "query_time_sec": 3.817,
+    "vector_dims": 512,
+    "queries": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "hint": "Opening scene, strong negative stance",
+        "top_indices": [
+          5,
+          26,
+          23,
+          25,
+          143
+        ],
+        "top_sims": [
+          0.6224870433444387,
+          0.6151729406473417,
+          0.5998916065313533,
+          0.5952677002462774,
+          0.5947337359992717
+        ],
+        "top1_preview": "t today’s fete had been canceled. I confess all these festivities and fireworks are becoming weariso"
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "hint": "Political figure, scheming about inheritance",
+        "top_indices": [
+          21,
+          68,
+          67,
+          72,
+          12
+        ],
+        "top_sims": [
+          0.6668765579723395,
+          0.6255184255479975,
+          0.6237702335987619,
+          0.6142144964708717,
+          0.6126425867951932
+        ],
+        "top1_preview": "ft her kindly and tear-worn face and it now expressed only anxiety and fear.  “How about my son Borí"
+      },
+      {
+        "question": "How does Pierre behave at the soirée that shocks the guests?",
+        "hint": "Socially awkward, defends Napoleon",
+        "top_indices": [
+          13,
+          41,
+          28,
+          83,
+          20
+        ],
+        "top_sims": [
+          0.642105391426664,
+          0.6221820268967335,
+          0.6163049929905778,
+          0.6003559663849767,
+          0.596464979605405
+        ],
+        "top1_preview": " to an intimate acquaintance.  Anna Pávlovna’s alarm was justified, for Pierre turned away from the "
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "hint": "Fear and duty, strict father",
+        "top_indices": [
+          8,
+          125,
+          141,
+          124,
+          123
+        ],
+        "top_sims": [
+          0.615666342317435,
+          0.6152878974745541,
+          0.6028916218359572,
+          0.5931699286189611,
+          0.5814076444338585
+        ],
+        "top1_preview": " two such splendid children? I don’t speak of Anatole, your youngest. I don’t like him,” she added i"
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "hint": "Deathbed, fight over inheritance/portfolio",
+        "top_indices": [
+          116,
+          114,
+          97,
+          98,
+          115
+        ],
+        "top_sims": [
+          0.7480602344081801,
+          0.7430658582360014,
+          0.7378431037921185,
+          0.7253307453954649,
+          0.7250201972913444
+        ],
+        "top1_preview": "n. This lasted about two minutes, which to Pierre seemed an hour. Suddenly the broad muscles and lin"
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy?",
+        "hint": "Multiple examples across chapters",
+        "top_indices": [
+          14,
+          10,
+          4,
+          51,
+          84
+        ],
+        "top_sims": [
+          0.6119750465835703,
+          0.6031298556091206,
+          0.5944322972443224,
+          0.5860084276740007,
+          0.5850932629628345
+        ],
+        "top1_preview": "ducated abroad, and this reception at Anna Pávlovna’s was the first he had attended in Russia. He kn"
+      },
+      {
+        "question": "Which character struggles with finding meaning in life?",
+        "hint": "Pierre's existential crisis",
+        "top_indices": [
+          39,
+          40,
+          41,
+          127,
+          86
+        ],
+        "top_sims": [
+          0.3873167423941104,
+          0.33792290648435186,
+          0.335347120873561,
+          0.3346635114361286,
+          0.3296626458204648
+        ],
+        "top1_preview": " vain, stupid, trivial in everything—that’s what women are when you see them in their true colors! W"
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "hint": "Dissatisfaction with society life, glory",
+        "top_indices": [
+          33,
+          56,
+          138,
+          136,
+          34
+        ],
+        "top_sims": [
+          0.6436048989306041,
+          0.6104480664550425,
+          0.5861151873193157,
+          0.5768174514911694,
+          0.5752656110430543
+        ],
+        "top1_preview": "n sent abroad with an abbé as tutor, and had remained away till he was twenty. When he returned to M"
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "hint": "Likely NOT in 100k slice (comes much later)",
+        "top_indices": [
+          206,
+          205,
+          209,
+          208,
+          189
+        ],
+        "top_sims": [
+          0.5252108634289281,
+          0.5178519029397421,
+          0.5028712491911107,
+          0.49188194491977205,
+          0.4848218541600169
+        ],
+        "top1_preview": "t simultaneously, and at the moment when the first report was heard a fourth was seen. Then two repo"
+      },
+      {
+        "question": "Napoleon",
+        "hint": "Single word, tests how model handles short queries",
+        "top_indices": [
+          26,
+          143,
+          24,
+          23,
+          27
+        ],
+        "top_sims": [
+          0.45320474953217604,
+          0.4235641909059707,
+          0.3901773773500942,
+          0.3872757551315298,
+          0.37138248876090474
+        ],
+        "top1_preview": "at Napoleon showed greatness of soul by not fearing to take on himself the whole responsibility of t"
+      }
+    ]
+  },
+  "large-256": {
+    "embed_time_sec": 36.466,
+    "query_time_sec": 1.837,
+    "vector_dims": 256,
+    "queries": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "hint": "Opening scene, strong negative stance",
+        "top_indices": [
+          26,
+          6,
+          25,
+          5,
+          143
+        ],
+        "top_sims": [
+          0.6086862264887122,
+          0.5929889200171804,
+          0.5839738873572866,
+          0.5836473640082385,
+          0.5819572744442527
+        ],
+        "top1_preview": "at Napoleon showed greatness of soul by not fearing to take on himself the whole responsibility of t"
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "hint": "Political figure, scheming about inheritance",
+        "top_indices": [
+          21,
+          68,
+          67,
+          9,
+          66
+        ],
+        "top_sims": [
+          0.7297514396416596,
+          0.6942483028098765,
+          0.6801728198883266,
+          0.6592511412465605,
+          0.6523668161314308
+        ],
+        "top1_preview": "ft her kindly and tear-worn face and it now expressed only anxiety and fear.  “How about my son Borí"
+      },
+      {
+        "question": "How does Pierre behave at the soirée that shocks the guests?",
+        "hint": "Socially awkward, defends Napoleon",
+        "top_indices": [
+          13,
+          28,
+          82,
+          41,
+          83
+        ],
+        "top_sims": [
+          0.6588899710195453,
+          0.6469881635853061,
+          0.6341548149017916,
+          0.6339664885783024,
+          0.6253941205633601
+        ],
+        "top1_preview": " to an intimate acquaintance.  Anna Pávlovna’s alarm was justified, for Pierre turned away from the "
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "hint": "Fear and duty, strict father",
+        "top_indices": [
+          8,
+          125,
+          141,
+          146,
+          72
+        ],
+        "top_sims": [
+          0.6350492073641989,
+          0.6025612191555716,
+          0.5905507954951783,
+          0.5897256842289195,
+          0.5720367467548253
+        ],
+        "top1_preview": " two such splendid children? I don’t speak of Anatole, your youngest. I don’t like him,” she added i"
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "hint": "Deathbed, fight over inheritance/portfolio",
+        "top_indices": [
+          114,
+          116,
+          97,
+          98,
+          115
+        ],
+        "top_sims": [
+          0.7563033261186647,
+          0.734117148174031,
+          0.7278818215652505,
+          0.7083519490727757,
+          0.7043000463820991
+        ],
+        "top1_preview": "ce of the priest was heard respectfully congratulating the dying man on having received the sacramen"
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy?",
+        "hint": "Multiple examples across chapters",
+        "top_indices": [
+          14,
+          51,
+          4,
+          27,
+          130
+        ],
+        "top_sims": [
+          0.635015969325994,
+          0.6333011435297996,
+          0.6318143300359943,
+          0.6198187905938317,
+          0.6170718603323769
+        ],
+        "top1_preview": "ducated abroad, and this reception at Anna Pávlovna’s was the first he had attended in Russia. He kn"
+      },
+      {
+        "question": "Which character struggles with finding meaning in life?",
+        "hint": "Pierre's existential crisis",
+        "top_indices": [
+          39,
+          8,
+          146,
+          127,
+          92
+        ],
+        "top_sims": [
+          0.4583170018518231,
+          0.41426708825703695,
+          0.4013460349178501,
+          0.39775113156776987,
+          0.3923645496613394
+        ],
+        "top1_preview": " vain, stupid, trivial in everything—that’s what women are when you see them in their true colors! W"
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "hint": "Dissatisfaction with society life, glory",
+        "top_indices": [
+          33,
+          56,
+          171,
+          138,
+          38
+        ],
+        "top_sims": [
+          0.6341072907070116,
+          0.633606886876559,
+          0.5870784048666968,
+          0.5848338977388837,
+          0.5794695063133875
+        ],
+        "top1_preview": "n sent abroad with an abbé as tutor, and had remained away till he was twenty. When he returned to M"
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "hint": "Likely NOT in 100k slice (comes much later)",
+        "top_indices": [
+          206,
+          205,
+          209,
+          189,
+          208
+        ],
+        "top_sims": [
+          0.5413333130086218,
+          0.5287156125215328,
+          0.5179341900930596,
+          0.505076157001892,
+          0.4985768009922168
+        ],
+        "top1_preview": "t simultaneously, and at the moment when the first report was heard a fourth was seen. Then two repo"
+      },
+      {
+        "question": "Napoleon",
+        "hint": "Single word, tests how model handles short queries",
+        "top_indices": [
+          26,
+          143,
+          24,
+          27,
+          23
+        ],
+        "top_sims": [
+          0.49820833247774066,
+          0.46241341261439445,
+          0.4349443217225632,
+          0.40267416431832825,
+          0.4006670512453261
+        ],
+        "top1_preview": "at Napoleon showed greatness of soul by not fearing to take on himself the whole responsibility of t"
+      }
+    ]
+  }
+}

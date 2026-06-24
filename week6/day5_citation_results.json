@@ -1,0 +1,188 @@
+[
+  {
+    "question": "What is Anna Pavlovna's opinion about Napoleon?",
+    "chunks": [
+      131,
+      62,
+      129
+    ],
+    "prompt_cite": {
+      "cited_excerpts": [
+        2,
+        3
+      ],
+      "verified": 2,
+      "total_checked": 2,
+      "verify_details": [
+        {
+          "excerpt": 3,
+          "found": true
+        },
+        {
+          "excerpt": 2,
+          "found": true
+        }
+      ],
+      "input_tokens": 539,
+      "output_tokens": 194
+    },
+    "api_cite": {
+      "citation_count": 0,
+      "cited_docs": [],
+      "citations": [],
+      "input_tokens": 492,
+      "output_tokens": 104,
+      "error": null
+    }
+  },
+  {
+    "question": "How does Pierre behave at Anna Pavlovna's soirée?",
+    "chunks": [
+      66,
+      105,
+      63
+    ],
+    "prompt_cite": {
+      "cited_excerpts": [
+        1,
+        3
+      ],
+      "verified": 0,
+      "total_checked": 2,
+      "verify_details": [
+        {
+          "excerpt": 1,
+          "found": false
+        },
+        {
+          "excerpt": 3,
+          "found": false
+        }
+      ],
+      "input_tokens": 563,
+      "output_tokens": 208
+    },
+    "api_cite": {
+      "citation_count": 0,
+      "cited_docs": [],
+      "citations": [],
+      "input_tokens": 515,
+      "output_tokens": 131,
+      "error": null
+    }
+  },
+  {
+    "question": "How does Tolstoy portray high society's hypocrisy in the opening chapters?",
+    "chunks": [
+      190,
+      120,
+      249
+    ],
+    "prompt_cite": {
+      "cited_excerpts": [
+        1,
+        2,
+        3
+      ],
+      "verified": 1,
+      "total_checked": 3,
+      "verify_details": [
+        {
+          "excerpt": 1,
+          "found": true
+        },
+        {
+          "excerpt": 3,
+          "found": false
+        },
+        {
+          "excerpt": 2,
+          "found": false
+        }
+      ],
+      "input_tokens": 583,
+      "output_tokens": 328
+    },
+    "api_cite": {
+      "citation_count": 0,
+      "cited_docs": [],
+      "citations": [],
+      "input_tokens": 535,
+      "output_tokens": 184,
+      "error": null
+    }
+  },
+  {
+    "question": "What motivates Prince Andrei to join the army?",
+    "chunks": [
+      160,
+      322,
+      406
+    ],
+    "prompt_cite": {
+      "cited_excerpts": [
+        1,
+        2,
+        3
+      ],
+      "verified": 0,
+      "total_checked": 2,
+      "verify_details": [
+        {
+          "excerpt": 1,
+          "found": false
+        },
+        {
+          "excerpt": 3,
+          "found": false
+        }
+      ],
+      "input_tokens": 543,
+      "output_tokens": 169
+    },
+    "api_cite": {
+      "citation_count": 0,
+      "cited_docs": [],
+      "citations": [],
+      "input_tokens": 493,
+      "output_tokens": 93,
+      "error": null
+    }
+  },
+  {
+    "question": "What happens at the Battle of Borodino?",
+    "chunks": [
+      370,
+      379,
+      237
+    ],
+    "prompt_cite": {
+      "cited_excerpts": [
+        1,
+        3
+      ],
+      "verified": 2,
+      "total_checked": 2,
+      "verify_details": [
+        {
+          "excerpt": 1,
+          "found": true
+        },
+        {
+          "excerpt": 3,
+          "found": true
+        }
+      ],
+      "input_tokens": 526,
+      "output_tokens": 150
+    },
+    "api_cite": {
+      "citation_count": 0,
+      "cited_docs": [],
+      "citations": [],
+      "input_tokens": 478,
+      "output_tokens": 69,
+      "error": null
+    }
+  }
+]

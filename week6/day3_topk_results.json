@@ -1,0 +1,580 @@
+{
+  "1": {
+    "results": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "top_k": 1,
+        "sims": [
+          0.5687139630317688
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpt shows Anna Pavlovna interrupting Pierre's defense of Napoleon by suggesting he move to another table, which implies she is uncomfortable with or disapproving of his pro-Napoleon remarks, but the excerpt does not explicitly state her own opinion about Napoleon.",
+        "input_tokens": 235,
+        "output_tokens": 70
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "top_k": 1,
+        "sims": [
+          0.582678496837616
+        ],
+        "answer": "Based on the provided excerpts, I can only partially answer this question. According to the context, **Prince Vasili is the next heir to the count's fortune through his wife**. What he wants can be inferred from the situation described: since the count is gravely ill, Prince Vasili stands to inherit an **immense fortune of forty thousand serfs and millions of rubles**, suggesting he has a strong interest in securing that inheritance.\n\nHowever, the excerpt provides limited detail about Prince Vasili's broader character, motivations, or actions beyond his position as a potential heir. More context from the book would be needed to fully describe who he is and the full extent of what he wants.",
+        "input_tokens": 270,
+        "output_tokens": 149
+      },
+      {
+        "question": "How does Pierre behave at Anna Pavlovna's soirée?",
+        "top_k": 1,
+        "sims": [
+          0.651099443435669
+        ],
+        "answer": "Based on the provided excerpts, Pierre behaves with a sense of wonder and anxiety at Anna Pavlovna's soirée. Having been educated abroad, this is his first such reception in Russia, and he is overwhelmed by the gathering of what he believes to be Petersburg's intellectual elite. He is compared to \"a child in a toyshop,\" not knowing which way to look and afraid of missing any clever conversation. He observes the self-confident and refined expressions of those present with great expectation, always anticipating hearing something profound.",
+        "input_tokens": 254,
+        "output_tokens": 116
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "top_k": 1,
+        "sims": [
+          0.5204304456710815
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question in detail. The excerpt only briefly mentions that Princess Mary Bolkónskaya is **\"very unhappy with her father\"**, indicating a troubled or difficult relationship between them, but no further specifics about the nature of that unhappiness or its causes are provided in this passage.",
+        "input_tokens": 267,
+        "output_tokens": 75
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy in the opening chapters?",
+        "top_k": 1,
+        "sims": [
+          0.4463249444961548
+        ],
+        "answer": "Based on the provided excerpts, I can offer a partial answer, though the single excerpt limits a complete analysis.\n\nIn this passage, Prince Andrew reveals Tolstoy's critical view of high society through **self-aware cynicism**. He describes the aristocratic world as an \"enchanted circle\" of \"drawing rooms, gossip, balls, vanity, and triviality\" — one he recognizes as hollow yet cannot escape. The hypocrisy is embodied in Prince Andrew himself: he admits to being \"amiable\" with a \"caustic wit\" that earns admiration at Anna Pávlovna's salon, while privately despising the very audience that flatters him. His contempt for the \"stupid set\" his wife depends upon further underscores the gap between social performance and genuine feeling.\n\nHowever, **based on the provided excerpts, I cannot fully answer this question** as it asks about the \"opening chapters\" broadly. The excerpt only captures one character's private confession, and additional context from Anna Pávlovna's salon scenes and other characters' perspectives would be needed to comprehensively describe Tolstoy's full portrayal of high society's hypocrisy.",
+        "input_tokens": 274,
+        "output_tokens": 259
+      },
+      {
+        "question": "What different attitudes toward war are expressed by the characters?",
+        "top_k": 1,
+        "sims": [
+          0.4363898038864136
+        ],
+        "answer": "Based on the provided excerpts, I can only partially answer this question, as only one character's attitude is represented in the single excerpt provided.\n\nIn this passage, the character speaking expresses an **ambivalent and personally motivated** attitude toward war. Rather than citing patriotism, duty, or ideology, he admits he doesn't fully know why he's going (\"I don't know. I must.\"), and ultimately reveals a personal, almost escapist reason — that his current life \"does not suit\" him. This suggests war is seen as an outlet or escape rather than a noble cause.\n\nPierre's attitude, by contrast, is only implied through his questioning (\"Why are you going to the war?\"), suggesting curiosity or perhaps skepticism about the motivations for going to war, but the excerpt does not provide enough detail about **Pierre's own views** on war to make a full comparison.\n\nTo fully answer what *different* attitudes toward war are expressed across the characters, **more excerpts from the book would be needed**.",
+        "input_tokens": 195,
+        "output_tokens": 217
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "top_k": 1,
+        "sims": [
+          0.6301302909851074
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The single excerpt only briefly mentions that Count Bezúkhov is in \"bad health\" and experiencing distress over \"vexation about his son,\" but it does not describe the actual scene of him dying. Details such as the setting, who is present at his deathbed, his physical condition, or the events surrounding his death are not included in the provided context.",
+        "input_tokens": 230,
+        "output_tokens": 94
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "top_k": 1,
+        "sims": [
+          0.46762561798095703
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The single excerpt provided only shows Prince Andrew asking Pierre about *his* career choices (between being a guardsman or a diplomatist), but contains no information about Prince Andrew's own motivations for joining the army. To answer this question, additional context about Prince Andrew's personal reasons, ambitions, or circumstances would be needed.",
+        "input_tokens": 241,
+        "output_tokens": 83
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "top_k": 1,
+        "sims": [
+          0.40859532356262207
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The single excerpt provided discusses the Boulogne expedition, Napoleon potentially crossing the Channel, and a mention of Villeneuve — none of which describe the Battle of Borodino. To answer this question, excerpts depicting the battle itself, including its key events, participants, and outcomes, would be needed.",
+        "input_tokens": 240,
+        "output_tokens": 82
+      },
+      {
+        "question": "Napoleon",
+        "top_k": 1,
+        "sims": [
+          0.5111734867095947
+        ],
+        "answer": "Based on the provided excerpts, the text presents **two contrasting views of Napoleon**:\n\n1. One perspective (expressed with eagerness) argues Napoleon was great because he **\"rose superior to the Revolution, suppressed its abuses,\"** while preserving its positive elements — namely **equality of citizenship, freedom of speech, and freedom of the press** — and that this is what earned him power.\n\n2. The opposing view, offered by the vicomte, is more conditional: he would only consider Napoleon a great man if, **\"having obtained power, without availing himself of it to commit murder he had restored it to the rightful king.\"**\n\nThe excerpt highlights a debate about whether Napoleon's greatness is defined by his achievements or undermined by his use of power, but I cannot provide a fuller analysis without additional context from the book.",
+        "input_tokens": 240,
+        "output_tokens": 181
+      }
+    ],
+    "total_input": 2446,
+    "total_output": 1326,
+    "cost": 0.027228000000000002
+  },
+  "3": {
+    "results": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "top_k": 3,
+        "sims": [
+          0.5686872601509094,
+          0.5382379293441772,
+          0.5379102230072021
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts show Anna Pávlovna's reactions to others discussing Napoleon — she is clearly uncomfortable and tries to stop Pierre from speaking — but her own personal opinion about Napoleon is never directly stated in these passages. What is evident is that she finds Pierre's defense of Napoleon \"inappropriate\" and tries to redirect the conversation, suggesting she disapproves of such views being expressed, but her specific stance on Napoleon himself is not explicitly addressed in the provided context.",
+        "input_tokens": 483,
+        "output_tokens": 110
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "top_k": 3,
+        "sims": [
+          0.582678496837616,
+          0.5551925897598267,
+          0.5348892211914062
+        ],
+        "answer": "Based on the provided excerpts, Prince Vasili is a nobleman who is the **next heir to Count Cyril Vladimirovich's fortune through his wife**. He has come to Moscow ostensibly on \"inspection business,\" but in reality he has come to see the gravely ill Count, likely to protect his inheritance interests.\n\nSpecifically, Prince Vasili wants to ensure that **he, rather than Pierre, inherits the count's immense fortune** — described as forty thousand serfs and millions of rubles. As seen in Excerpt 3, he is pressuring Princess Catherine Semënovna about a letter to the Emperor and a will written in Pierre's favor, warning her that if such documents exist among the count's papers, she and her sisters would not be heiresses either.",
+        "input_tokens": 563,
+        "output_tokens": 173
+      },
+      {
+        "question": "How does Pierre behave at Anna Pavlovna's soirée?",
+        "top_k": 3,
+        "sims": [
+          0.6521334052085876,
+          0.6237592697143555,
+          0.6178352236747742
+        ],
+        "answer": "Based on the provided excerpts, Pierre behaves awkwardly and somewhat impolitically at Anna Pávlovna's soirée. Having been educated abroad, he is overwhelmed by the gathering, described as being \"like a child in a toyshop\" who doesn't know where to look, eagerly anticipating profound conversation. His social missteps are notable: he commits acts of impoliteness by leaving one lady before she has finished speaking to him, and then continuing to engage another lady who wishes to get away. His behavior suggests an earnest but socially clumsy character who is more absorbed in intellectual discussion than in observing the refined social etiquette expected at such gatherings.",
+        "input_tokens": 507,
+        "output_tokens": 150
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "top_k": 3,
+        "sims": [
+          0.5204885005950928,
+          0.47018492221832275,
+          0.4691680073738098
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The only relevant mention is in **Excerpt 1**, where it is briefly stated that Princess Mary Bolkonskaya is \"very unhappy with her father,\" suggesting a difficult or troubled relationship. However, the excerpts do not provide further details about the nature of their relationship or the reasons for her unhappiness.",
+        "input_tokens": 552,
+        "output_tokens": 83
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy in the opening chapters?",
+        "top_k": 3,
+        "sims": [
+          0.44630730152130127,
+          0.44006967544555664,
+          0.4395080804824829
+        ],
+        "answer": "Based on the provided excerpts, Tolstoy portrays high society's hypocrisy through several revealing details. Prince Andrew himself exposes the emptiness of salon culture, describing it as an \"enchanted circle\" of \"drawing rooms, gossip, balls, vanity, and triviality\" from which he cannot escape, while simultaneously admitting he cultivates his wit specifically because \"at Anna Pávlovna's they listen to me\" — suggesting his own complicity in the very culture he despises.\n\nThe excerpts also show society's superficiality through the gossip about Count Bezukhov and Pierre, where the rustling movement of guests through anterooms frames their idle chatter about others' misfortunes and improprieties. Additionally, the vicomte's conversation reveals political hypocrisy among the aristocracy, noting that sovereigns who claim loyalty to noble causes are simultaneously \"sending ambassadors to compliment the usurper,\" highlighting the gap between stated values and actual behavior.\n\nHowever, based only on these excerpts, I cannot provide a fully comprehensive answer about **all** the ways Tolstoy portrays this hypocrisy in the opening chapters, as these are limited fragments and likely omit other key scenes and characterizations from those chapters.",
+        "input_tokens": 527,
+        "output_tokens": 276
+      },
+      {
+        "question": "What different attitudes toward war are expressed by the characters?",
+        "top_k": 3,
+        "sims": [
+          0.4363781213760376,
+          0.4280630350112915,
+          0.39730751514434814
+        ],
+        "answer": "Based on the provided excerpts, two distinct attitudes toward war are expressed:\n\n1. **Personal dissatisfaction as motivation**: One character (in Excerpt 1) admits he doesn't have a clear ideological reason for going to war, instead citing that his current life \"does not suit\" him — suggesting war as an escape rather than a principled choice.\n\n2. **Ideological selectivity**: The speaker in Excerpt 2 expresses a conditional willingness to fight, stating he would be \"the first to enter the army\" if it were a war for freedom, but opposes the current conflict because it serves England and Austria against Napoleon, whom he calls \"the greatest man in the world.\"\n\nThese two perspectives contrast sharply — one character is driven by personal restlessness while the other applies a moral and political framework to judge whether a war is worth fighting. Excerpt 3 hints at a third character who is keenly interested in the war discussion, though his attitude is not elaborated in the provided excerpts.",
+        "input_tokens": 324,
+        "output_tokens": 219
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "top_k": 3,
+        "sims": [
+          0.6301208138465881,
+          0.6179269552230835,
+          0.6053648591041565
+        ],
+        "answer": "Based on the provided excerpts, Count Bezukhov's death scene is described as follows:\n\nThe old count suffered a sixth stroke while, ironically, a ball was taking place at the Rostov household. The doctors declared that recovery was impossible, and he received last rites — including mute confession, communion, and preparations for the sacrament of unction. The atmosphere inside the house was filled with the characteristic \"bustle and thrill of suspense\" typical of such grave moments. Anna Mikhaylovna, who visited him during this period, described him as being in a terrible state, saying \"one would not know him, he is so ill.\"",
+        "input_tokens": 495,
+        "output_tokens": 143
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "top_k": 3,
+        "sims": [
+          0.46760833263397217,
+          0.45819854736328125,
+          0.44937288761138916
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts discuss military service in the context of other characters — Pierre's indecision about joining the Guards or diplomacy, Princess Anna Mikhaylovna securing a position for Boris through Prince Vasili, and Berg's practical financial motivations for joining the Guards — but none of the excerpts specifically address Prince Andrei's motivations for joining the army.",
+        "input_tokens": 487,
+        "output_tokens": 92
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "top_k": 3,
+        "sims": [
+          0.40860939025878906,
+          0.40539467334747314,
+          0.3780282139778137
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts provided do not contain any information about the Battle of Borodino. They focus instead on conversations about Napoleon's Boulogne expedition and Boris's military transfer into the Semënov Guards regiment through Prince Vasili's influence. To answer a question about the Battle of Borodino, excerpts describing that specific engagement would be needed.",
+        "input_tokens": 470,
+        "output_tokens": 92
+      },
+      {
+        "question": "Napoleon",
+        "top_k": 3,
+        "sims": [
+          0.5111703872680664,
+          0.4517698287963867,
+          0.44958293437957764
+        ],
+        "answer": "Based on the provided excerpts, Napoleon is discussed in the context of his greatness and moral character. Pierre argues that **Napoleon is great because he rose above the Revolution**, preserving its positive aspects (equality of citizenship, freedom of speech and press) while suppressing its abuses, and that his execution of the Duc d'Enghien demonstrated \"greatness of soul\" in taking personal responsibility for a politically necessary act. The vicomte, however, **challenges this view**, arguing Napoleon could only be called truly great if, having obtained power, he had restored it to the rightful king rather than using it for his own ends. There is also a brief mention of Napoleon's potential Boulogne expedition, though that topic is quickly set aside in the conversation.",
+        "input_tokens": 453,
+        "output_tokens": 163
+      }
+    ],
+    "total_input": 4861,
+    "total_output": 1501,
+    "cost": 0.037098
+  },
+  "5": {
+    "results": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "top_k": 5,
+        "sims": [
+          0.5686872601509094,
+          0.5382379293441772,
+          0.5379102230072021,
+          0.5211029648780823,
+          0.49362730979919434
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts show Anna Pávlovna's reactions to *others* discussing Napoleon — she appears uncomfortable and tries to redirect the conversation when Pierre defends Napoleon (such as trying to get him to move to another table and being in \"dismay\") — but her own personal opinion of Napoleon is never directly stated in these passages.",
+        "input_tokens": 767,
+        "output_tokens": 85
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "top_k": 5,
+        "sims": [
+          0.5827268958091736,
+          0.5551998019218445,
+          0.5349159836769104,
+          0.5201272368431091,
+          0.5068477988243103
+        ],
+        "answer": "Based on the provided excerpts, Prince Vasili is a nobleman who is related to Count Cyril Vladimirovich (described as \"the next heir through his wife\") and is also connected to Pierre's father. He has traveled to Moscow ostensibly on \"inspection business,\" but his real motive is to visit the gravely ill Count, likely to secure his inheritance interests.\n\nWhat Prince Vasili wants is to protect his claim to the Count's immense fortune — which includes **forty thousand serfs and millions of rubles**. He is concerned because the Count has written a will favoring Pierre, and he is pressuring Princess Catherine Semënovna to recognize that if this will and a letter to the Emperor exist among the Count's papers, she and her sisters would not be heiresses. He argues against Pierre's claim, though the princess counters that \"Pierre is illegitimate\" and therefore cannot legally inherit the estate.",
+        "input_tokens": 810,
+        "output_tokens": 201
+      },
+      {
+        "question": "How does Pierre behave at Anna Pavlovna's soirée?",
+        "top_k": 5,
+        "sims": [
+          0.6521334052085876,
+          0.6237592697143555,
+          0.6178352236747742,
+          0.6087591648101807,
+          0.60357666015625
+        ],
+        "answer": "Based on the provided excerpts, Pierre behaves awkwardly and somewhat impolitically at Anna Pávlovna's soirée. He is overwhelmed and wide-eyed, described \"like a child in a toyshop,\" constantly looking around as if afraid of missing something and seemingly in search of somebody. He commits social blunders, such as leaving a lady before she has finished speaking and then detaining another who wishes to get away, and he sits \"awkwardly in the middle of the drawing room on the first chair he had come across, blocking the way for everyone.\" Despite the countess's attempts to engage him in conversation, he answers only in monosyllables, appearing oblivious to the fact that he is causing an inconvenience to those around him.",
+        "input_tokens": 759,
+        "output_tokens": 168
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "top_k": 5,
+        "sims": [
+          0.5204885005950928,
+          0.47018492221832275,
+          0.4691680073738098,
+          0.4637584686279297,
+          0.4538087844848633
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question in detail. The only relevant reference appears in **Excerpt 1**, where Princess Mary Bolkónskaya is described as \"a little person who is very unhappy with her father,\" suggesting a troubled or difficult relationship between them. However, the excerpts do not provide further specific details about the nature of their relationship or the reasons for her unhappiness.",
+        "input_tokens": 799,
+        "output_tokens": 91
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy in the opening chapters?",
+        "top_k": 5,
+        "sims": [
+          0.44630730152130127,
+          0.44006967544555664,
+          0.4395080804824829,
+          0.4361213445663452,
+          0.43308424949645996
+        ],
+        "answer": "Based on the provided excerpts, Tolstoy portrays high society's hypocrisy through several interconnected details. Prince Andrew himself acknowledges the hollow nature of the social world he inhabits, describing it as \"an enchanted circle\" of \"drawing rooms, gossip, balls, vanity, and triviality\" — yet he participates in it, noting that \"at Anna Pávlovna's they listen to me\" despite recognizing the company as \"stupid.\" The guests at these gatherings engage in petty gossip about Pierre's illegitimate birth while simultaneously enjoying the wealth and connections of his family, revealing their moral inconsistency. The vicomte's commentary about sovereigns \"sending ambassadors to compliment the usurper\" while claiming to support the Bourbon cause further illustrates how political posturing masks self-serving behavior beneath a veneer of principle.",
+        "input_tokens": 765,
+        "output_tokens": 190
+      },
+      {
+        "question": "What different attitudes toward war are expressed by the characters?",
+        "top_k": 5,
+        "sims": [
+          0.4363781213760376,
+          0.4280630350112915,
+          0.39730751514434814,
+          0.3943967819213867,
+          0.3809836506843567
+        ],
+        "answer": "Based on the provided excerpts, several contrasting attitudes toward war are expressed:\n\n**Reluctant/Personal Motivation**: One character (likely Andrei) admits he doesn't fully know why he's going to war, suggesting his motivation is more about escaping his current life than patriotic duty — \"the life I am leading here does not suit me.\"\n\n**Principled Opposition**: Pierre argues that fighting for freedom would be justifiable (\"I should be the first to enter the army\"), but believes helping England and Austria against Napoleon is wrong, as he considers Napoleon \"the greatest man in the world.\"\n\n**Skeptical/Fearful**: Shinshín expresses cynical doubt about the war's purpose, questioning why they should fight Bonaparte and warning that Russia may be next to suffer, as Austria already had.\n\n**Engaged Interest**: At least one unnamed character listens intently to war discussions, suggesting curiosity or concern about the conflict.\n\nThese attitudes range from personal disillusionment to ideological objection to pragmatic skepticism, reflecting a broader ambivalence among the characters about the necessity and justice of the war against Napoleon.",
+        "input_tokens": 532,
+        "output_tokens": 244
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "top_k": 5,
+        "sims": [
+          0.6301208138465881,
+          0.6179269552230835,
+          0.6053648591041565,
+          0.5428822040557861,
+          0.5428467988967896
+        ],
+        "answer": "Based on the provided excerpts, the scene of Count Bezukhov's dying can be described as follows:\n\nCount Bezukhov suffered a **sixth stroke** while a ball was taking place at the Rostovs', and the doctors declared recovery impossible. His final moments were marked by the solemn religious rituals of the era — a **mute confession, communion, and preparations for the sacrament of unction** — creating an atmosphere of tense, bustling suspense within the house. Outside, **undertakers lurked near the gates**, hiding whenever carriages approached as they awaited an expensive funeral commission, while the **Military Governor of Moscow** came in person to pay his last respects to the once-celebrated figure of Catherine's court. Anna Mikhaylovna, who visited him, described him as being in a **terrible state**, barely recognizable due to his illness.",
+        "input_tokens": 733,
+        "output_tokens": 193
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "top_k": 5,
+        "sims": [
+          0.46762561798095703,
+          0.45824795961380005,
+          0.4493781328201294,
+          0.4326499104499817,
+          0.43077313899993896
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts discuss other characters' military decisions — such as Pierre's uncertainty about his career, Boris's transfer to the Guards through Prince Vasili's influence, and Berg's practical financial motivations for joining the Guards — but they do not contain any information specifically explaining Prince Andrei's motivations for joining the army.",
+        "input_tokens": 774,
+        "output_tokens": 83
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "top_k": 5,
+        "sims": [
+          0.40860939025878906,
+          0.40539467334747314,
+          0.3780282139778137,
+          0.37289130687713623,
+          0.35603559017181396
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts provided do not contain any information about the Battle of Borodino. The passages instead discuss topics such as the Boulogne expedition, Napoleon potentially crossing the English Channel, Boris's military transfer to the Semënov Guards regiment, and general conversations about Napoleon and the Revolution. A description of the Battle of Borodino would require different excerpts from the text.",
+        "input_tokens": 683,
+        "output_tokens": 97
+      },
+      {
+        "question": "Napoleon",
+        "top_k": 5,
+        "sims": [
+          0.5111734867095947,
+          0.45177268981933594,
+          0.4495713710784912,
+          0.44106340408325195,
+          0.4211745262145996
+        ],
+        "answer": "Based on the provided excerpts, Napoleon is portrayed through contrasting perspectives:\n\n**Defenders of Napoleon** (like Pierre) argue that he was great because he \"rose superior to the Revolution, suppressed its abuses, preserved all that was good in it—equality of citizenship and freedom of speech and of the press.\" Pierre also defends the execution of the Duc d'Enghien as a \"political necessity,\" claiming Napoleon showed \"greatness of soul\" by taking full responsibility for it.\n\n**Critics of Napoleon** (like the vicomte) reject this view, arguing he could only be called great had he restored power to the \"rightful king\" rather than keeping it himself. The vicomte also warns that Napoleon's continued rule would destroy French society through \"intrigues, violence, exile, and executions.\"\n\nThe excerpts also include an anecdote portraying Napoleon in an unflattering light — allegedly sparing the Duc d'Enghien when he had him at his mercy, only to later execute him — suggesting ingratitude and treachery.",
+        "input_tokens": 717,
+        "output_tokens": 232
+      }
+    ],
+    "total_input": 7339,
+    "total_output": 1584,
+    "cost": 0.045777
+  },
+  "10": {
+    "results": [
+      {
+        "question": "What is Anna Pavlovna's opinion about Napoleon?",
+        "top_k": 10,
+        "sims": [
+          0.5686872601509094,
+          0.5382379293441772,
+          0.5379102230072021,
+          0.5211029648780823,
+          0.49362730979919434,
+          0.4919917583465576,
+          0.48531872034072876,
+          0.4767709970474243,
+          0.4718029499053955,
+          0.47015380859375
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts show Anna Pávlovna's reactions to *others'* opinions about Napoleon, but do not directly state her own views. What can be inferred is that she appears uncomfortable with Pierre's defense of Napoleon — she tries to interrupt him when he declares that \"the execution of the Duc d'Enghien was a political necessity\" and that Napoleon \"showed greatness of soul,\" and she is described as feeling sure Pierre \"would say something inappropriate\" before he speaks. This suggests she likely holds an unfavorable view of Napoleon, but her explicit personal opinion is not stated in these excerpts.",
+        "input_tokens": 1444,
+        "output_tokens": 145
+      },
+      {
+        "question": "Who is Prince Vasili and what does he want?",
+        "top_k": 10,
+        "sims": [
+          0.582678496837616,
+          0.5551925897598267,
+          0.5348892211914062,
+          0.520122230052948,
+          0.5067927241325378,
+          0.5053646564483643,
+          0.49952566623687744,
+          0.49932795763015747,
+          0.4990023374557495,
+          0.4988222122192383
+        ],
+        "answer": "Based on the provided excerpts, Prince Vasili is a Russian nobleman and one of the potential heirs to the fortune of Count Cyril Vladimirovich, who is gravely ill. He is connected to Pierre through family relations, as Anna Pavlovna knew Pierre's father to be a connection of Prince Vasili's.\n\nPrince Vasili's primary motivation appears to be securing the count's inheritance. He has traveled to Moscow ostensibly on \"inspection business,\" but in reality to visit the dying count (Excerpt 2). He is particularly concerned about a will and a letter to the Emperor that would leave the estate to Pierre instead of to himself and the direct heirs, arguing to the princess that if these documents exist, \"you and your sisters are not heiresses\" (Excerpt 3). He also contends that Pierre is illegitimate and therefore cannot legally inherit the estate (Excerpt 5), suggesting he is maneuvering to ensure the fortune passes to himself rather than to Pierre.",
+        "input_tokens": 1390,
+        "output_tokens": 218
+      },
+      {
+        "question": "How does Pierre behave at Anna Pavlovna's soirée?",
+        "top_k": 10,
+        "sims": [
+          0.651099443435669,
+          0.6231006979942322,
+          0.6172041296958923,
+          0.607687771320343,
+          0.606395959854126,
+          0.599292516708374,
+          0.5939571261405945,
+          0.588829517364502,
+          0.5844898223876953,
+          0.5821319222450256
+        ],
+        "answer": "Based on the provided excerpts, Pierre behaves awkwardly and inappropriately at Anna Pavlovna's soirée. He commits social blunders, such as leaving a lady before she finishes speaking and then detaining another who wishes to get away (Excerpt 3), and sits \"awkwardly in the middle of the drawing room on the first chair he had come across, blocking the way for everyone\" without noticing the inconvenience he causes (Excerpt 5).\n\nDespite his social clumsiness, Pierre is genuinely intellectually engaged — he eagerly starts conversations about substantive topics like the balance of power and the abbé's theories, described as having a \"simple-minded eagerness\" (Excerpt 10). He looks around constantly \"as if in search of something,\" suggesting he is overwhelmed and disoriented in this social setting, which aligns with the detail that this was his first such reception in Russia after being educated abroad, and that he \"did not know which way to look, afraid of missing any clever conversation\" (Excerpt 1).",
+        "input_tokens": 1312,
+        "output_tokens": 233
+      },
+      {
+        "question": "What is the relationship between Princess Marya and her father?",
+        "top_k": 10,
+        "sims": [
+          0.5204304456710815,
+          0.4701606035232544,
+          0.4691163897514343,
+          0.4637271761894226,
+          0.4537280201911926,
+          0.4519471526145935,
+          0.4371476173400879,
+          0.4360320568084717,
+          0.4295235872268677,
+          0.42657744884490967
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The only relevant mention is in Excerpt 1, where an unnamed speaker describes Princess Mary Bolkónskaya as \"a little person who is very unhappy with her father,\" suggesting a difficult or strained relationship. However, the excerpts do not provide further details about the nature of their relationship or the reasons for her unhappiness.",
+        "input_tokens": 1493,
+        "output_tokens": 88
+      },
+      {
+        "question": "How does Tolstoy portray high society's hypocrisy in the opening chapters?",
+        "top_k": 10,
+        "sims": [
+          0.44630730152130127,
+          0.44006967544555664,
+          0.4395080804824829,
+          0.4361213445663452,
+          0.43308424949645996,
+          0.42438530921936035,
+          0.4243449568748474,
+          0.4145975708961487,
+          0.41378164291381836,
+          0.4076908826828003
+        ],
+        "answer": "Based on the provided excerpts, Tolstoy portrays high society's hypocrisy through several subtle but pointed observations. Anna Pávlovna's drawing room operates on a strict social hierarchy, where she carefully \"serves up\" guests like the vicomte \"like a well-garnished joint of roast beef on a hot dish\" (Excerpt 6), reducing people to mere social commodities valued for their entertainment and status rather than genuine worth.\n\nThe hypocrisy is further evident in how society gossips freely about Pierre's illegitimacy (Excerpts 3 and 4) while simultaneously welcoming him into their circles, and in how guests perform refinement while engaging in petty judgment. Prince Andrew himself offers a scathing insider critique, acknowledging that he participates in \"drawing rooms, gossip, balls, vanity, and triviality\" while recognizing them as an \"enchanted circle I cannot escape from\" (Excerpt 1).\n\nFinally, the contrast between the society's polished, refined French manners and the shallowness of their concerns — debating Napoleonic politics as entertainment while sending ambassadors to \"compliment the usurper\" (Excerpt 2) — reveals a fundamental disconnect between their aristocratic posturing and their actual moral convictions.",
+        "input_tokens": 1441,
+        "output_tokens": 283
+      },
+      {
+        "question": "What different attitudes toward war are expressed by the characters?",
+        "top_k": 10,
+        "sims": [
+          0.4363781213760376,
+          0.4280630350112915,
+          0.39730751514434814,
+          0.3943967819213867,
+          0.3809836506843567,
+          0.3743593692779541,
+          0.3612906336784363,
+          0.354725182056427,
+          0.349401593208313,
+          0.3493161201477051
+        ],
+        "answer": "Based on the provided excerpts, several contrasting attitudes toward war are expressed:\n\n**Pierre** appears idealistic and anti-war, stating he could only support \"a war for freedom\" but considers fighting to help England and Austria against Napoleon to be \"not right\" (Excerpt 2). He naively suggests that wars would cease if people only fought based on personal conviction, calling that prospect \"splendid\" (Excerpt 10).\n\n**Prince Andrew** takes a more cynical, pragmatic view, dismissing Pierre's idealism with an ironic smile and noting that while a world without war might be splendid, \"it will never come about\" (Excerpt 10). His personal motivation for going to war stems not from patriotism but from dissatisfaction with shallow society life — escaping \"drawing rooms, gossip, balls, vanity, and triviality\" (Excerpt 8).\n\n**Shinshín** expresses skepticism and fear, questioning why Russia should fight Napoleon at all and warning that Austria's defeat may foreshadow Russia's own (Excerpt 4).\n\nA fourth character (Excerpt 1) offers perhaps the most honest and confused response — admitting he doesn't fully know why he's going, only that his current life \"does not suit\" him, suggesting war as an escape rather than a principled cause.",
+        "input_tokens": 1223,
+        "output_tokens": 293
+      },
+      {
+        "question": "Describe the scene where the old Count Bezukhov is dying",
+        "top_k": 10,
+        "sims": [
+          0.6301289796829224,
+          0.6179364323616028,
+          0.6054013967514038,
+          0.5428916215896606,
+          0.5428807735443115,
+          0.5221380591392517,
+          0.5199376344680786,
+          0.5132790207862854,
+          0.5080147981643677,
+          0.5012098550796509
+        ],
+        "answer": "Based on the provided excerpts, the scene around Count Bezukhov's dying can be described as follows:\n\nCount Bezukhov suffered a **sixth stroke** while a ball was taking place at the Rostovs', and the doctors pronounced recovery impossible. His house was filled with **\"the bustle and thrill of suspense usual at such moments\"** — he received a mute confession, communion, and preparations were made for the sacrament of unction. Outside the gates, **undertakers waited in expectation of an expensive funeral**, hiding whenever a carriage drove up. The **Military Governor of Moscow** came in person that evening to bid a last farewell to the celebrated grandee. Pierre, the count's illegitimate son, was prevented from seeing his father by Prince Vasili, who had settled in the count's house and warned Pierre that the count was \"very, very ill.\"",
+        "input_tokens": 1384,
+        "output_tokens": 196
+      },
+      {
+        "question": "What motivates Prince Andrei to join the army?",
+        "top_k": 10,
+        "sims": [
+          0.46762561798095703,
+          0.45824795961380005,
+          0.4493781328201294,
+          0.4326499104499817,
+          0.43077313899993896,
+          0.42443376779556274,
+          0.4237821102142334,
+          0.4146031141281128,
+          0.41416215896606445,
+          0.4136272668838501
+        ],
+        "answer": "Based on the provided excerpts, Prince Andrew's motivation for joining the army is briefly addressed in Excerpt 9, where he states: **\"I am going because the life I am leading here does not suit me!\"** He also says \"I must,\" suggesting a sense of duty or obligation, though he initially claims not to know his reasons.\n\nHowever, the excerpts provide only this brief exchange with Pierre and do not elaborate further on the deeper personal or philosophical motivations behind Prince Andrew's decision to go to war. A more complete answer would require additional context from the book.",
+        "input_tokens": 1350,
+        "output_tokens": 122
+      },
+      {
+        "question": "What happens at the Battle of Borodino?",
+        "top_k": 10,
+        "sims": [
+          0.40859532356262207,
+          0.40541648864746094,
+          0.3780999183654785,
+          0.3728870153427124,
+          0.35603833198547363,
+          0.35545074939727783,
+          0.3467830419540405,
+          0.33753645420074463,
+          0.33117806911468506,
+          0.3295555114746094
+        ],
+        "answer": "Based on the provided excerpts, I cannot fully answer this question. The excerpts focus primarily on early events in the novel, including discussions about the Boulogne expedition, Boris's transfer to the Guards regiment, and general talk about the war with Napoleon. The Battle of Borodino is not mentioned or described in any of the provided context excerpts.",
+        "input_tokens": 1338,
+        "output_tokens": 77
+      },
+      {
+        "question": "Napoleon",
+        "top_k": 10,
+        "sims": [
+          0.5111703872680664,
+          0.4517698287963867,
+          0.44958293437957764,
+          0.44107145071029663,
+          0.421208918094635,
+          0.4205000400543213,
+          0.4028661251068115,
+          0.4007943868637085,
+          0.39824771881103516,
+          0.38906317949295044
+        ],
+        "answer": "Based on the provided excerpts, Napoleon is portrayed through contrasting perspectives in what appears to be a salon debate.\n\n**Pierre** defends Napoleon as a great man who \"rose superior to the Revolution, suppressed its abuses, preserved all that was good in it—equality of citizenship and freedom of speech,\" and justified the execution of the Duc d'Enghien as a \"political necessity\" for the general good. He also argues Napoleon alone \"understood the Revolution and quelled it.\"\n\n**The Vicomte** takes a critical view, suggesting Napoleon's continued rule would destroy French society through \"intrigues, violence, exile, and executions,\" and implies he could only be considered truly great had he restored power to the rightful king.\n\n**Prince Andrew** offers a more nuanced position, acknowledging Napoleon's personal greatness in specific moments (such as at the bridge of Arcola and the hospital at Jaffa), but noting there are \"other acts which it is difficult to justify.\"\n\nOverall, Napoleon serves as a divisive figure in these excerpts, representing both the promise and the dangers of revolutionary ideals, with characters disagreeing sharply over whether his ends justified his means.",
+        "input_tokens": 1254,
+        "output_tokens": 257
+      }
+    ],
+    "total_input": 13629,
+    "total_output": 1912,
+    "cost": 0.069567
+  }
+}

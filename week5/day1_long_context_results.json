@@ -1,0 +1,64 @@
+{
+  "10k": [
+    {
+      "id": "beginning",
+      "question": "In the opening scene at Anna Pavlovna's soirée, what specific political topic does she raise, and what is her stance on it?",
+      "difficulty": "事实查找",
+      "target_position": "开头",
+      "size": "10k",
+      "answer": "Based on the text, Anna Pavlovna raises the topic of **the political situation in Europe regarding Napoleon Bonaparte and the threat of war**. Specifically, she references Napoleon's expansion, noting that \"Genoa and Lucca are now just family estates of the Buonapartes.\"\n\nHer stance is strongly **pro-Russian intervention and anti-Napoleon**. She refers to Napoleon as \"that Antichrist\" and a \"murderer and villain.\" She expresses several specific positions:\n\n1. She **distrusts Austria**, declaring \"Austria never has wished, and does not wish, for war. She is betraying us!\"\n2. She **criticizes England** as being driven purely by \"commercial spirit\" and incapable of understanding Emperor Alexander's noble motives, noting that England \"has refused to evacuate Malta.\"\n3. She **dismisses Prussia**, calling its neutrality \"just a trap\" and rejecting the words of Hardenburg and Haugwitz.\n4. She places her faith entirely in **Russia and Emperor Alexander**, declaring \"Russia alone must save Europe\" and that the Emperor \"will fulfill his vocation and crush the hydra of revolution.\"\n\nShe is so passionate in her declarations that even she pauses, \"smiling at her own impetuosity,\" suggesting her political enthusiasm is both genuine and characteristically performative.",
+      "input_tokens": 10385,
+      "output_tokens": 294,
+      "ttft_sec": 6.239,
+      "total_sec": 14.06
+    },
+    {
+      "id": "early_detail",
+      "question": "Describe the first time Pierre Bezukhov appears. What is his physical appearance and social situation at that point?",
+      "difficulty": "细节提取",
+      "target_position": "前段",
+      "size": "10k",
+      "answer": "## Pierre Bezukhov's First Appearance\n\nPierre is introduced in **Chapter II** of Book One during Anna Pávlovna's reception. Here is what the text reveals:\n\n### Physical Appearance\nHe is described as **\"a stout, heavily built young man with close-cropped hair, spectacles, the light-colored breeches fashionable at that time, a very high ruffle, and a brown dress coat.\"** The text also notes he was **\"certainly rather bigger than the other men in the room.\"**\n\n### Social Situation\nPierre's social standing is somewhat ambiguous and humble at this point:\n- He is **\"an illegitimate son of Count Bezúkhov\"**, described as \"a well-known grandee of Catherine's time who now lay dying in Moscow\"\n- He **\"had not yet entered either the military or civil service\"**\n- He **\"had only just returned from abroad where he had been educated\"**\n- Crucially, **\"this was his first appearance in society\"**\n\n### Reception by Others\nAnna Pávlovna greeted him with **\"the nod she accorded to the lowest hierarchy in her drawing room\"** and regarded him with anxiety, as if seeing **\"something too large and unsuited to the place.\"** Despite this, he was distinguished by **\"a clever though shy, but observant and natural, expression which distinguished him from everyone else in that drawing room.\"**",
+      "input_tokens": 10379,
+      "output_tokens": 321,
+      "ttft_sec": 2.768,
+      "total_sec": 10.48
+    },
+    {
+      "id": "middle",
+      "question": "What exactly happens to Prince Andrei at the Battle of Austerlitz? Describe the sequence of events and what he sees/thinks.",
+      "difficulty": "段落级细节",
+      "target_position": "中段",
+      "size": "10k",
+      "answer": "Based on the book content provided above, **I cannot answer this question**. The text only covers the early chapters of Book One (1805), which are set in Anna Pávlovna Schérer's drawing room in St. Petersburg. The content ends mid-sentence with a character asking about her son Borís.\n\nThe Battle of Austerlitz and whatever happens to Prince Andrei (Prince Andrew Bolkónski) there is not covered in the excerpt provided to me. While we can see in these early chapters that Prince Andrew mentions he is going to the war as an aide-de-camp to General Kutúzov, the actual battle scenes and their consequences fall in later portions of the book that are not included in the text above.",
+      "input_tokens": 10384,
+      "output_tokens": 164,
+      "ttft_sec": 2.032,
+      "total_sec": 5.53
+    },
+    {
+      "id": "reasoning",
+      "question": "Based on the text, what are the key differences between how Kutuzov and Napoleon approach military strategy? Give specific examples from the text.",
+      "difficulty": "跨段落推理",
+      "target_position": "多处",
+      "size": "10k",
+      "answer": "Based on the text provided, **there is no substantive discussion of Kutuzov's or Napoleon's military strategies**. The text covers only the early social gathering at Anna Pávlovna Schérer's reception in St. Petersburg, and any mentions of these figures are brief and indirect:\n\n- **Kutuzov** is mentioned only in passing — Prince Andrew notes that \"General Kutúzov has been pleased to take me as an aide-de-camp,\" and Anna Pávlovna mentions that young Bolkónski \"is an aide-de-camp of Kutúzov's.\"\n- **Napoleon (Buonaparte)** is referenced primarily in the context of political conversation and gossip — Anna Pávlovna calls him \"that Antichrist\" and a \"murderer and villain,\" and the Vicomte tells an anecdote about Napoleon and the Duc d'Enghien involving a fainting fit, but nothing about his military strategy.\n\nThe text simply does not contain material comparing or contrasting their military approaches. To answer this question properly, one would need to consult later portions of *War and Peace* not included in the provided excerpt.",
+      "input_tokens": 10383,
+      "output_tokens": 263,
+      "ttft_sec": 2.071,
+      "total_sec": 7.3
+    },
+    {
+      "id": "last_chapter",
+      "question": "In the final chapter (or epilogue), what is Pierre doing and what is his state of mind? Be specific.",
+      "difficulty": "末尾细节",
+      "target_position": "末尾",
+      "size": "10k",
+      "answer": "Based on the book content provided, I cannot answer this question. The text only includes the **table of contents** listing all chapters and epilogues, followed by the actual narrative content of **Book One, Chapters I–IV**. The final chapters and epilogues (First Epilogue: 1813–20 and Second Epilogue) are listed in the table of contents but their actual text is not included in the provided excerpt.\n\nThe last scene involving Pierre in the provided text shows him at **Anna Pávlovna's reception** in Chapter IV, where he is described as gazing at Hélène \"with rapturous, almost frightened, eyes\" and eagerly engaging in conversation, particularly about the balance of power with the Abbé Morio — but this is far from the book's conclusion.",
+      "input_tokens": 10378,
+      "output_tokens": 179,
+      "ttft_sec": 2.006,
+      "total_sec": 5.67
+    }
+  ]
+}
