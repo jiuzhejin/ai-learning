@@ -64,9 +64,13 @@
 
 ## Product Architecture Hypotheses
 
-待 Week 9 实测后填写：
+基于 Week 9 已有实测，先记**可检验的最小假设**。这里只写假设，不当作已证实事实；没有实测的产品不写品牌判断。
 
-- Cursor 可能的架构：
-- Claude Code / TRAE CLI 可能的架构：
-- Copilot / Alt 可能的架构：
+- TRAE CLI 可能的架构：
+  从可观察行为看，更像**先检索相关文件、再按需组装上下文**的 agent 工具。证据是 T1 的 summary + 最新周采样、T4 的 grep 全局定位、T7 的 git diff / 工作区范围驱动。是否内部还混合使用 long-context packing，Week 9 证据不足。
 
+- TRAE SOLO Code 模块可能的架构：
+  从可观察行为看，底层与 TRAE CLI 高度相近：grep/采样式读取、事后 diff、测试修复、code review 能力都接近；产品层额外提供显式上下文注入入口（添加到对话 / 评论到对话）以及 Work / Code / Design 模块分层。是否内部采用与 CLI 相同的上下文打包策略，Week 9 只能说“高度疑似”，不能坐实。
+
+- 补全插件类产品可能的架构：
+  与 agent 工具不是一类产品形态。其关键差异可能在局部上下文、低延迟、事前预览与逐步接受，而不是 repo 级任务编排。Week 9 只证伪了“TRAE SOLO 本体不属于这一类”，尚未直接实测这一类产品本身。
