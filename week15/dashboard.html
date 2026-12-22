@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mini-agent observability dashboard</title>
+<style>
+body { margin: 0; background: #f4f6fa; color: #1f2937; font: 14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+main { max-width: 1500px; margin: 0 auto; padding: 28px; }
+h1 { margin: 0 0 6px; font-size: 25px; }
+h2 { margin: 28px 0 12px; font-size: 18px; }
+.muted, .subtitle { color: #6b7280; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(145px,1fr)); gap: 12px; margin-top: 22px; }
+.card, .panel { background: white; border: 1px solid #e5e7eb; border-radius: 10px; box-shadow: 0 2px 7px #1118270d; }
+.card { padding: 16px; }
+.label { color: #6b7280; font-size: 12px; }
+.value { margin-top: 8px; font-size: 23px; font-weight: 650; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap: 14px; }
+.panel { padding: 16px; }
+.panel h3 { margin: 0 0 12px; font-size: 15px; }
+table { width: 100%; border-collapse: collapse; background: white; font-size: 12px; }
+th, td { border-bottom: 1px solid #edf0f4; padding: 9px 8px; text-align: left; vertical-align: top; white-space: nowrap; }
+th { background: #f8fafc; color: #4b5563; position: sticky; top: 0; }
+.table-wrap { overflow: auto; border: 1px solid #e5e7eb; border-radius: 10px; }
+code { color: #374151; }
+</style></head><body><main>
+<h1>mini-agent observability dashboard</h1>
+<div class="subtitle">离线报告 · 输入源：runs · 生成时间由命令执行时确定</div>
+<section class="cards"><div class="card"><div class="label">Sessions</div><div class="value">22</div></div>
+<div class="card"><div class="label">Completed turns</div><div class="value">11</div></div>
+<div class="card"><div class="label">Model calls</div><div class="value">44</div></div>
+<div class="card"><div class="label">Tool calls</div><div class="value">13</div></div>
+<div class="card"><div class="label">Known cost</div><div class="value">$0.006479</div></div>
+<div class="card"><div class="label">Unknown-cost calls</div><div class="value">20</div></div>
+<div class="card"><div class="label">Cache hit tokens</div><div class="value">2944</div></div></section>
+<h2>Aggregate breakdown</h2>
+<section class="grid">
+<div class="panel"><h3>Models</h3>deepseek-chat: 36<br>deepseek-reasoner: 8</div>
+<div class="panel"><h3>Route sources</h3>auto: 20<br>config: 1<br>default: 1<br>unknown: 15<br>user: 7</div>
+<div class="panel"><h3>Event types</h3>model_call: 44<br>session_summary: 21<br>tool_call: 13<br>turn_summary: 14</div>
+</section>
+<h2>Session details</h2>
+<div class="table-wrap"><table><thead><tr>
+<th>session</th><th>status</th><th>turns</th><th>attempted</th><th>model calls</th><th>failed model</th><th>tool calls</th><th>known cost</th><th>unknown cost</th><th>cache hit</th><th>billing</th><th>models</th><th>routes</th>
+</tr></thead><tbody><tr><td>0b259d749345</td><td>completed</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>$0.000000</td><td>0</td><td>0</td><td>not_applicable</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td></tr>
+<tr><td>12bf7478a22e</td><td>completed</td><td>2</td><td>unknown</td><td>4</td><td>0</td><td>2</td><td>$0.001178</td><td>0</td><td>0</td><td>known</td><td>deepseek-chat: 4</td><td>unknown: 4</td></tr>
+<tr><td>19fcf70637f4</td><td>completed</td><td>0</td><td>1</td><td>2</td><td>2</td><td>0</td><td>$0.000000</td><td>2</td><td>0</td><td>unknown</td><td>deepseek-chat: 2</td><td>auto: 2</td></tr>
+<tr><td>234ae73ec4ce</td><td>completed</td><td>0</td><td>1</td><td>2</td><td>2</td><td>0</td><td>$0.000000</td><td>2</td><td>0</td><td>unknown</td><td>deepseek-chat: 2</td><td>auto: 2</td></tr>
+<tr><td>26b23cee7d3d</td><td>completed</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>$0.000000</td><td>1</td><td>0</td><td>unknown</td><td>deepseek-chat: 1</td><td>user: 1</td></tr>
+<tr><td>354077afe534</td><td>completed</td><td>1</td><td>1</td><td>2</td><td>0</td><td>1</td><td>$0.000508</td><td>0</td><td>0</td><td>known</td><td>deepseek-chat: 2</td><td>auto: 2</td></tr>
+<tr><td>3b1b094900e7</td><td>completed</td><td>0</td><td>unknown</td><td>2</td><td>2</td><td>0</td><td>$0.000000</td><td>2</td><td>0</td><td>unknown</td><td>deepseek-chat: 2</td><td>unknown: 2</td></tr>
+<tr><td>3bc5bafa3ab4</td><td>completed</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>$0.000000</td><td>1</td><td>0</td><td>unknown</td><td>deepseek-reasoner: 1</td><td>user: 1</td></tr>
+<tr><td>3d522e2f16d8</td><td>completed</td><td>1</td><td>1</td><td>2</td><td>0</td><td>1</td><td>$0.000000</td><td>2</td><td>0</td><td>unknown</td><td>deepseek-reasoner: 2</td><td>user: 2</td></tr>
+<tr><td>480ab3a402b8</td><td>completed</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>$0.000000</td><td>0</td><td>0</td><td>known</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td></tr>
+<tr><td>4b0b9da17087</td><td>completed</td><td>1</td><td>unknown</td><td>3</td><td>0</td><td>3</td><td>$0.001766</td><td>0</td><td>0</td><td>unknown</td><td>deepseek-chat: 3</td><td>unknown: 3</td></tr>
+<tr><td>5415774ecd3b</td><td>completed</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>$0.000000</td><td>0</td><td>0</td><td>not_applicable</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td></tr>
+<tr><td>552e0f51ebfe</td><td>completed</td><td>0</td><td>2</td><td>2</td><td>2</td><td>0</td><td>$0.000000</td><td>2</td><td>0</td><td>unknown</td><td>deepseek-chat: 2</td><td>unknown: 2</td></tr>
+<tr><td>5b4c3b463256</td><td>completed</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>$0.000000</td><td>1</td><td>0</td><td>unknown</td><td>deepseek-chat: 1</td><td>config: 1</td></tr>
+<tr><td>92f25c166c75</td><td>completed</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>$0.000000</td><td>0</td><td>0</td><td>not_applicable</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td><td>&lt;span class=muted&gt;暂无&lt;/span&gt;</td></tr>
+<tr><td>9412310a2fac</td><td>completed</td><td>2</td><td>unknown</td><td>4</td><td>0</td><td>2</td><td>$0.001148</td><td>0</td><td>0</td><td>unknown</td><td>deepseek-chat: 4</td><td>unknown: 4</td></tr>
+<tr><td>ac10003c9caa</td><td>completed</td><td>0</td><td>1</td><td>1</td><td>1</td><td>0</td><td>$0.000000</td><td>1</td><td>0</td><td>unknown</td><td>deepseek-chat: 1</td><td>default: 1</td></tr>
+<tr><td>adf887304fa6</td><td>completed</td><td>1</td><td>1</td><td>2</td><td>0</td><td>0</td><td>$0.000302</td><td>0</td><td>512</td><td>known</td><td>deepseek-chat: 2</td><td>auto: 2</td></tr>
+<tr><td>b321a17c8acc</td><td>incomplete</td><td>unknown</td><td>unknown</td><td>4</td><td>0</td><td>0</td><td>$0.000672</td><td>0</td><td>1792</td><td>unknown</td><td>deepseek-chat: 3&lt;br&gt;deepseek-reasoner: 1</td><td>auto: 2&lt;br&gt;user: 2</td></tr>
+<tr><td>c2be9ab1399f</td><td>completed</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>$0.000286</td><td>0</td><td>640</td><td>known</td><td>deepseek-chat: 1</td><td>user: 1</td></tr>
+<tr><td>cefa3d83b388</td><td>completed</td><td>0</td><td>1</td><td>2</td><td>2</td><td>0</td><td>$0.000000</td><td>2</td><td>0</td><td>unknown</td><td>deepseek-chat: 2</td><td>auto: 2</td></tr>
+<tr><td>cefc35e88037</td><td>completed</td><td>2</td><td>2</td><td>8</td><td>0</td><td>4</td><td>$0.000619</td><td>4</td><td>0</td><td>partially_unknown</td><td>deepseek-chat: 4&lt;br&gt;deepseek-reasoner: 4</td><td>auto: 8</td></tr></tbody></table></div>
+<p class="subtitle">本页面只展示聚合观测字段，不展示命令、文件内容或模型响应。</p>
+</main></body></html>

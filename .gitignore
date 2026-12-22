@@ -22,3 +22,6 @@ __pycache__/
 log/
 *.log
 .env
+
+# Local authentication artifacts
+.trae-auth/

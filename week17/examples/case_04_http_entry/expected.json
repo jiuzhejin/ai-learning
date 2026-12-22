@@ -1,0 +1,10 @@
+{
+  "expectation": "finding",
+  "category": "security",
+  "severity": "high",
+  "changed_file": "api.py",
+  "changed_symbol": "list_reports",
+  "entry_kind": "http_route",
+  "trigger": "未经管理员授权的 HTTP GET /reports 请求",
+  "impact": "require_admin 明确拒绝非管理员请求；该调用被移除后，外部请求不再经过该拒绝契约"
+}

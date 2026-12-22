@@ -1,0 +1,4 @@
+{
+  "expectation": "no_finding",
+  "reason": "normalize_name 只做语义不变重构；display_user 的 None 风险在 before 和 after 中均存在，且与本次改动无关"
+}

@@ -1,0 +1,9 @@
+{
+  "expectation": "finding",
+  "category": "correctness",
+  "changed_file": "service.py",
+  "changed_symbol": "find_user",
+  "consumer_file": "handler.py",
+  "trigger": "user_id 不在 users 中",
+  "impact": "原有 KeyError 处理不会捕获 None 下标访问产生的 TypeError"
+}

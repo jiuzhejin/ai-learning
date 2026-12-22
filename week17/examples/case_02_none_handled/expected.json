@@ -1,0 +1,4 @@
+{
+  "expectation": "no_finding",
+  "reason": "find_user 的新 None 返回值已由当前调用方显式处理"
+}
